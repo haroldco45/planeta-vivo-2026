@@ -1,25 +1,25 @@
 {
- "actualizado": "2026-11-28T13:58:23.178Z",
- "actualizadoBogota": "28 de noviembre de 2026 a las 8:58 a. m.",
+ "actualizado": "2026-11-28T21:39:39.009Z",
+ "actualizadoBogota": "28 de noviembre de 2026 a las 4:39 p. m.",
  "fuentes": {
   "wwfInicio": "error: bloqueado y sin respaldo",
   "wwfNoticias": "error: sitio no disponible en esta corrida",
   "wwfRSS": "error: sitio no disponible en esta corrida",
-  "prensa": 10,
+  "prensa": 9,
   "prensaBing": 12,
-  "prensaAmbiente": 8,
+  "prensaAmbiente": 10,
   "notasAbiertas": 0,
   "fotosPrensa": 5,
   "fotosGaleria": 80,
   "videosCanal": 24,
-  "traducciones": 5,
+  "traducciones": 4,
   "errorTraduccion": "google: HTTP 429",
   "rutas": {
    "news.google.com": "directo",
    "www.bing.com": "directo",
    "www.youtube.com": "directo"
   },
-  "segundos": 61
+  "segundos": 60
  },
  "wwf": [
   {
@@ -1599,7 +1599,7 @@
    "fecha": "2026-10-16T17:31:41+00:00",
    "canal": "WWF Colombia",
    "titulo_en": "After being looted, the turtles return to their nests",
-   "resumen_en": "For years, green turtle nests were raided and the hatchlings were left unprotected. But hope has its own form of patience. Communities protected and restored nesting beaches, while"
+   "resumen_en": "For years, green sea turtle nests were raided and the hatchlings were left unprotected. But hope has its own form of patience. Communities protected and restored nesting beaches, while"
   },
   {
    "id": "ax4XzEjgk7w",
