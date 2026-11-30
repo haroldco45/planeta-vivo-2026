@@ -1,26 +1,26 @@
 {
- "actualizado": "2026-11-29T20:10:22.530Z",
- "actualizadoBogota": "29 de noviembre de 2026 a las 3:10 p. m.",
+ "actualizado": "2026-11-30T02:07:58.043Z",
+ "actualizadoBogota": "29 de noviembre de 2026 a las 9:07 p. m.",
  "fuentes": {
   "wwfInicio": "error: bloqueado y sin respaldo",
   "wwfNoticias": "error: sitio no disponible en esta corrida",
   "wwfRSS": "error: sitio no disponible en esta corrida",
-  "prensa": "error: HTTP 429",
+  "prensa": 8,
   "prensaBing": 12,
   "prensaAmbiente": 9,
   "notasAbiertas": 0,
-  "fotosPrensa": 8,
+  "fotosPrensa": 6,
   "paginasConFoto": 0,
   "fotosGaleria": 80,
   "videosCanal": 24,
   "traducciones": 4,
   "errorTraduccion": "google: HTTP 429",
   "rutas": {
-   "www.bing.com": "directo",
    "news.google.com": "directo",
+   "www.bing.com": "directo",
    "www.youtube.com": "directo"
   },
-  "segundos": 50
+  "segundos": 42
  },
  "wwf": [
   {
@@ -1532,34 +1532,6 @@
    "destacada": false,
    "primeraVez": "2026-11-29T11:40:45.604Z",
    "fotoRevisada": true
-  },
-  {
-   "id": "prensa-1bcdwwd",
-   "titulo": "La Hora del Planeta 2026: así puede participar del gran apagón mundial",
-   "resumen": "",
-   "fecha": "2026-03-20T18:33:00.000Z",
-   "imagen": "https://www.elespectador.com/wp-content/uploads/elespectador/2T23JM7ACVAYJLAIOUU3RHYW3M.jpg?resize=1200,630",
-   "credito": "© El Espectador",
-   "enlace": "https://www.elespectador.com/ambiente/bibo/la-hora-del-planeta-2026-asi-puede-participar-del-gran-apagon-mundial/",
-   "fuente": "El Espectador",
-   "tipo": "prensa",
-   "destacada": false,
-   "primeraVez": "2026-11-29T20:10:22.530Z",
-   "fotoRevisada": true
-  },
-  {
-   "id": "prensa-8pkoj2",
-   "titulo": "WWF Colombia anuncia quiénes son los jóvenes que más saben de biodiversidad en el país, a través de la iniciativa Sabiduría Salvaje",
-   "resumen": "",
-   "fecha": "2024-10-24T09:12:00.000Z",
-   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2024/10/24/671ab63f58e81.jpeg",
-   "credito": "© El Tiempo",
-   "enlace": "https://www.eltiempo.com/vida/medio-ambiente/wwf-colombia-anuncia-quienes-son-los-jovenes-que-mas-saben-de-biodiversidad-en-el-pais-a-traves-de-la-iniciativa-sabiduria-salvaje-3393456",
-   "fuente": "El Tiempo",
-   "tipo": "prensa",
-   "destacada": false,
-   "primeraVez": "2026-11-29T20:10:22.530Z",
-   "fotoRevisada": true
   }
  ],
  "videos": [
@@ -1678,7 +1650,7 @@
    "fecha": "2026-10-07T23:24:49+00:00",
    "canal": "WWF Colombia",
    "titulo_en": "Why is it raining so much and so hard? ⛈️",
-   "resumen_en": "Why is it raining so much and so heavily in the midst of the El Niño phenomenon?🔥⛈️🏜️🌡️ And what should we expect for the rest of the year? Our Director of Conservation and Governance, Carlos Mauricio Herrera, explains."
+   "resumen_en": "Why is it raining so much and so heavily in the middle of the El Niño phenomenon?🔥⛈️🏜️🌡️ And what should we expect for the rest of the year? Our Director of Conservation and Governance, Carlos Mauricio Herrera, explains."
   },
   {
    "id": "m1g-T1h5cLs",
