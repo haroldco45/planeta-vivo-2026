@@ -1,26 +1,26 @@
 {
- "actualizado": "2026-12-04T09:53:05.370Z",
- "actualizadoBogota": "4 de diciembre de 2026 a las 4:53 a. m.",
+ "actualizado": "2026-12-04T18:50:01.480Z",
+ "actualizadoBogota": "4 de diciembre de 2026 a las 1:50 p. m.",
  "fuentes": {
   "wwfInicio": "error: bloqueado y sin respaldo",
   "wwfNoticias": "error: sitio no disponible en esta corrida",
   "wwfRSS": "error: sitio no disponible en esta corrida",
-  "prensa": 23,
+  "prensa": 24,
   "prensaBing": 12,
-  "prensaAmbiente": 14,
+  "prensaAmbiente": 9,
   "notasAbiertas": 0,
   "fotosPrensa": 7,
   "paginasConFoto": 0,
   "fotosGaleria": 80,
   "videosCanal": 24,
-  "traducciones": 8,
+  "traducciones": 5,
   "errorTraduccion": "google: HTTP 429",
   "rutas": {
    "news.google.com": "directo",
    "www.bing.com": "directo",
    "www.youtube.com": "directo"
   },
-  "segundos": 50
+  "segundos": 60
  },
  "wwf": [
   {
@@ -443,6 +443,20 @@
  ],
  "prensa": [
   {
+   "id": "prensa-s9qoco",
+   "titulo": "Agenda 2040 de Acción de Plásticos en Colombia: la oportunidad ambiental, social y económica",
+   "resumen": "",
+   "fecha": "2026-12-04T17:36:12.000Z",
+   "imagen": "",
+   "credito": "",
+   "enlace": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBuN1VfbGI4WHdaQXl2TU51ZzVVYjFUN21Ubmt3eWtOU2ZrNnRxbkMtVXZjMWJSQjM0S2p3X29lbXhoN0hNZ2JJOE0wTGRjV3JYeUNMRGswdkVtcGptV1NBZHhjVVdoYU9temNjTXRGTlQ2WjQ5WGdYcHFob1NpUQ?oc=5",
+   "fuente": "WWF Colombia",
+   "tipo": "prensa",
+   "destacada": false,
+   "primeraVez": "2026-12-04T18:50:01.480Z",
+   "titulo_en": "2040 Plastics Action Agenda in Colombia: The Environmental, Social, and Economic Opportunity"
+  },
+  {
    "id": "prensa-1mpw24b",
    "titulo": "El plan con el que Colombia busca reducir los residuos plásticos en los próximos 14 años: el país busca disminuir en un 68 % residuos mal gestionados",
    "resumen": "",
@@ -530,7 +544,7 @@
    "id": "prensa-wfab3j",
    "titulo": "El negocio de invertir en la naturaleza: la oportunidad que tiene Colombia por delante",
    "resumen": "",
-   "fecha": "2026-11-30T19:00:13.000Z",
+   "fecha": "2026-12-01T00:04:52.000Z",
    "imagen": "",
    "credito": "",
    "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOSmJCRjZOQ2NNRW56NTU1R2lNY2gxY1Q1VzV0TWJnRnBabXZUeW9vWjFuMF9YNTNqdzJna0pBQkp2YzRsUjFfRmNKS3l4OE9hV2tqaHRwYzU4YVRwdGFMQUItcVloM1R0WWpwYnJqdFBqeTFtR2k4V2d2Y0g3bmljblV1QW8wV1VabWZEWW5Mckw5WWU0a0dIRjhEVWQ2ZVFKQ1NiTGxPQ2ZVeUVLM2p5cFNRVWM3LTREYzRtUTZpMjRtSWUxNFZJ?oc=5",
@@ -1532,20 +1546,6 @@
    "destacada": false,
    "primeraVez": "2026-10-24T01:44:27.869Z",
    "titulo_en": "Biodiversity loss threatens global economy"
-  },
-  {
-   "id": "prensa-198sh87",
-   "titulo": "\"Colombia debe evaluar si necesita una ley o un decreto para las compensaciones\"",
-   "resumen": "",
-   "fecha": "2026-10-14T07:00:00.000Z",
-   "imagen": "",
-   "credito": "",
-   "enlace": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPT0FNSnhJRmxxYXhNaUlLblhoWENMT3FZOVFINk1Dd2lPVllncE5iWHNwTDF4MEd1c3lTTi15bi1lalpERHVxQ1ZybFJhS1EweXVvNEdGVm9TcDkxcHNkNVU5bVdSUm9lNVVNZDZvcmVnWmRzMWtMVVZTOHlteVBUTmltWjZ0RzJzcE9zWWVwRktCVzdGcVdVZDh2WUJwWWdjdV9qTWx5dDVrNjNBaTNQTE1LU1FvRzNMMjloSXZTUdIBvwFBVV95cUxOR1pJT0FwaGcxQnpnM2tYYjlrWEI4VE5JRGhCUUtrU1h1VTdVdHFnYkhEWENIU1FCYnppMzhPV2RnZDFDR1o1SXlKV1YzOTBSRzFJNGIydUNRc3JJOTZWa21YR3BXV1FXVzhITDFGSV9LbzFlemdsbkNHR3lZLXpyQXhjZmJmNVl2NTdhY1JsRDhJRDNJRGVQYzJvTFB0SUY0bmdXSldselFfa2RmTUVjTmtSbDhXRFhvVFBGU3QxYw?oc=5",
-   "fuente": "LaRepublica.co",
-   "tipo": "prensa",
-   "destacada": false,
-   "primeraVez": "2026-10-24T01:44:27.869Z",
-   "titulo_en": "\"Colombia must evaluate whether it needs a law or decree for compensation\""
   }
  ],
  "videos": [
@@ -1628,7 +1628,7 @@
    "fecha": "2026-10-16T17:31:41+00:00",
    "canal": "WWF Colombia",
    "titulo_en": "After being looted, the turtles return to their nests",
-   "resumen_en": "For years, green turtle nests were raided and the hatchlings were left unprotected. But hope has its own form of patience. Communities protected and restored nesting beaches, while"
+   "resumen_en": "For years, green sea turtle nests were raided and the hatchlings were left unprotected. But hope has its own form of patience. Communities protected and restored nesting beaches, while"
   },
   {
    "id": "ax4XzEjgk7w",
