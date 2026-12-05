@@ -1,26 +1,26 @@
 {
- "actualizado": "2026-12-04T18:50:01.480Z",
- "actualizadoBogota": "4 de diciembre de 2026 a las 1:50 p. m.",
+ "actualizado": "2026-12-05T01:38:08.634Z",
+ "actualizadoBogota": "4 de diciembre de 2026 a las 8:38 p. m.",
  "fuentes": {
   "wwfInicio": "error: bloqueado y sin respaldo",
   "wwfNoticias": "error: sitio no disponible en esta corrida",
   "wwfRSS": "error: sitio no disponible en esta corrida",
-  "prensa": 24,
+  "prensa": 23,
   "prensaBing": 12,
-  "prensaAmbiente": 9,
+  "prensaAmbiente": 14,
   "notasAbiertas": 0,
   "fotosPrensa": 7,
   "paginasConFoto": 0,
   "fotosGaleria": 80,
   "videosCanal": 24,
-  "traducciones": 5,
+  "traducciones": 6,
   "errorTraduccion": "google: HTTP 429",
   "rutas": {
    "news.google.com": "directo",
    "www.bing.com": "directo",
    "www.youtube.com": "directo"
   },
-  "segundos": 60
+  "segundos": 51
  },
  "wwf": [
   {
@@ -443,6 +443,34 @@
  ],
  "prensa": [
   {
+   "id": "prensa-sv0dfu",
+   "titulo": "¿CÓMO SE VIVE UNA EXPEDICIÓN CIENTÍFICA?",
+   "resumen": "",
+   "fecha": "2026-12-05T00:06:17.000Z",
+   "imagen": "",
+   "credito": "",
+   "enlace": "https://news.google.com/rss/articles/CBMif0FVX3lxTE50cGE4Y0FxRUMwN0hCejVPMXdtVC1WejVCQ0ZMeEFKUjVCYlVHT05OVWdMQmZoRV81MTVlQWJmZTV2aVBUWjRNOF82LUwxMHRETEU3cEpNQ2MzdWFBcnRFWmktZjJRSWZHVTZlNjVRaW4yczk4VXAtSU53bWtQcVE?oc=5",
+   "fuente": "diariodelsur.com.co",
+   "tipo": "prensa",
+   "destacada": false,
+   "primeraVez": "2026-12-05T01:38:08.634Z",
+   "titulo_en": "WHAT IS IT LIKE TO BE ON A SCIENTIFIC EXPEDITION?"
+  },
+  {
+   "id": "prensa-2d78e0",
+   "titulo": "Estas son las 12 especies animales amenazadas en Colombia",
+   "resumen": "",
+   "fecha": "2026-12-04T23:48:46.000Z",
+   "imagen": "",
+   "credito": "",
+   "enlace": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOcVhGLTBJT1Y0dEtURUtjMW9sWl9CeWJIYUd0QzJTaFV3Y1J6YnhVbllwX3g1UF9rSDVrWlBhTm9WUnBDSkFVR0JKUTVqVkJZdTBJbHIxa3dzM0tqbEh3dXk4REhubzI2T29zVW9JZG5JbWJwUm56SUxSX0JIWHBwY0lzSVF0OWdsZklhUFdoTjRuY3d1MDRYbWVqVEE?oc=5",
+   "fuente": "Diario del Cauca",
+   "tipo": "prensa",
+   "destacada": false,
+   "primeraVez": "2026-12-05T01:38:08.634Z",
+   "titulo_en": "These are the 12 endangered animal species in Colombia"
+  },
+  {
    "id": "prensa-s9qoco",
    "titulo": "Agenda 2040 de Acción de Plásticos en Colombia: la oportunidad ambiental, social y económica",
    "resumen": "",
@@ -600,7 +628,7 @@
    "id": "prensa-l2fd2z",
    "titulo": "Nuevas especies en Colombia sorprenden a los científicos hoy",
    "resumen": "",
-   "fecha": "2026-11-23T21:01:05.000Z",
+   "fecha": "2026-11-23T08:00:00.000Z",
    "imagen": "",
    "credito": "",
    "enlace": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOOFNvekswcGxFemYyRG1MWUN6b0NkNFVRSFlJZ0dOeGxOREpRT2hTbENHdTdlWTVvSThWQzRRczA0b1ZQZzZ4RXQwanp2RU8zZDVIMnVEeDRFZk96aXFXZWxPSmx6RGtFUzVySTFhVlpHV3RwWXh4cFVRR0l6WVl5Tm1TQk9KQU12UmxUZFlVS3JOWTlGZ3oxMVhuMUdndkN6?oc=5",
@@ -1518,34 +1546,6 @@
    "destacada": false,
    "primeraVez": "2026-10-24T01:44:27.869Z",
    "titulo_en": "WWF warns of loss of 95% of wildlife in Latin America: what is at risk?"
-  },
-  {
-   "id": "prensa-144zz0s",
-   "titulo": "Autoridades ambientales nacionales plantean reformar las compensaciones",
-   "resumen": "",
-   "fecha": "2026-10-15T07:00:00.000Z",
-   "imagen": "",
-   "credito": "",
-   "enlace": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPdmFsT1Nna1lXUHBFMmxBb09yWUxmRmw2M1dVMWY2TG1NMFZoa3V0Z1ljYUQ5VE9WTExkcmp1cjJ1c19qQTBmVnFhZ292a0ZreWZWTHo3a09pZWFoQXVpSWpORmUxazJReEgtbHYxV1RqdzNEdFhzNXVSQmpCM2J5WlQ4Szh6d25HOEZ0dHBaWWZRQ3FXZUR0bDRQYXR0NkxpRU05YWduYWN1SUkzUkNSLXlWUdIBswFBVV95cUxNUXp6aDR4bWEyZlBKUHp5R0c2S1M3enFIU19VdW95a05xeVJtV2hTWWFtOFFvd2NoR3U5S3lBcGZRRjI1U3NiUk9TSFhLOThvYXMySFhjNy1sZHZOMWNMT3k0NWxxdnIwNU9tbGlwcE1FcERPeGJTWlZ6ajk2RWdxczZjVHdFN2s0VUJsR2pFb25NTmhDUXEwS29GeFBaLU45MlRJRFFyYkRWeDdXUno1bnJUOA?oc=5",
-   "fuente": "LaRepublica.co",
-   "tipo": "prensa",
-   "destacada": false,
-   "primeraVez": "2026-10-27T10:52:42.588Z",
-   "titulo_en": "National environmental authorities consider reforming compensation"
-  },
-  {
-   "id": "prensa-1w7z7h7",
-   "titulo": "La pérdida de biodiversidad amenaza a la economía mundial",
-   "resumen": "",
-   "fecha": "2026-10-14T23:47:06.000Z",
-   "imagen": "",
-   "credito": "",
-   "enlace": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQdVQ5aUhzMzN6S1VSVEN3UF9YT0I3S2dLeVNzUFJvQzF6aEpGeDBMRV9GZW1vbGlWWjdjdktFOGNTYlZHUzNXc3JZQ0VybS0yekZEd21lcER4cjRnN1JCYmpYM3MzZk1TX3loY1d0bHJfM1NtV0ZJTnIxcFAyYmJaaXlZMVRTTUF4WWRsbmtWWE9Yemd2LWhrM3RfLXI5MFE?oc=5",
-   "fuente": "Diario del Sur",
-   "tipo": "prensa",
-   "destacada": false,
-   "primeraVez": "2026-10-24T01:44:27.869Z",
-   "titulo_en": "Biodiversity loss threatens global economy"
   }
  ],
  "videos": [
