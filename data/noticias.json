@@ -1,11 +1,11 @@
 {
- "actualizado": "2026-12-05T01:38:08.634Z",
- "actualizadoBogota": "4 de diciembre de 2026 a las 8:38 p. m.",
+ "actualizado": "2026-12-05T10:23:56.313Z",
+ "actualizadoBogota": "5 de diciembre de 2026 a las 5:23 a. m.",
  "fuentes": {
   "wwfInicio": "error: bloqueado y sin respaldo",
   "wwfNoticias": "error: sitio no disponible en esta corrida",
   "wwfRSS": "error: sitio no disponible en esta corrida",
-  "prensa": 23,
+  "prensa": 18,
   "prensaBing": 12,
   "prensaAmbiente": 14,
   "notasAbiertas": 0,
@@ -13,14 +13,14 @@
   "paginasConFoto": 0,
   "fotosGaleria": 80,
   "videosCanal": 24,
-  "traducciones": 6,
+  "traducciones": 5,
   "errorTraduccion": "google: HTTP 429",
   "rutas": {
    "news.google.com": "directo",
    "www.bing.com": "directo",
    "www.youtube.com": "directo"
   },
-  "segundos": 51
+  "segundos": 54
  },
  "wwf": [
   {
@@ -442,6 +442,20 @@
   }
  ],
  "prensa": [
+  {
+   "id": "prensa-1qwuq1j",
+   "titulo": "Residuos plásticos: meta de circularidad al 2040",
+   "resumen": "",
+   "fecha": "2026-12-05T02:20:15.000Z",
+   "imagen": "",
+   "credito": "",
+   "enlace": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQMW1sVW5LOUIzanc4RkxBeHlRSnNnbzlGOGozMHNfZjBGMTdjT09ENGtvV09yWEQ0aXJTWExsUXozTW5SYy14dnJUUjNHSHIzN0NJcWViTVgwNHZqQ0RTMnFvelBnNGV3aXZ5QnhSSjRxU1FWakh5Rzk2ZWUtQlJpVU0xRG4wbGd6UkpRadIBlwFBVV95cUxOTGU2ZkVuMTRPb2t3TjlfelJJZzB1ckprNXVwLWYtcHVHRVJqYVBybVVIVmNmSGRyQ3VvN25wTjRPNnV3cUFlVnZPaTVfcU9WdVozWmFpcDl0ZzdPY2V4MmhrN3FPR2JoMlFMbnpRU2U2RG1FcFBKRGtvcHJBbFB5V3FVOW5QTFpmV3dOclpCQ0szanIxd1Nz?oc=5",
+   "fuente": "Diario Occidente",
+   "tipo": "prensa",
+   "destacada": false,
+   "primeraVez": "2026-12-05T10:23:56.313Z",
+   "titulo_en": "Plastic waste: Circularity target by 2040"
+  },
   {
    "id": "prensa-sv0dfu",
    "titulo": "¿CÓMO SE VIVE UNA EXPEDICIÓN CIENTÍFICA?",
@@ -964,7 +978,7 @@
    "id": "prensa-azkqf2",
    "titulo": "COP17 deja tareas urgentes a América Latina",
    "resumen": "",
-   "fecha": "2026-11-08T21:35:27.000Z",
+   "fecha": "2026-11-08T08:00:00.000Z",
    "imagen": "",
    "credito": "",
    "enlace": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdHNndktfUDBwQzlNZERYOWdEZm0wNFFlUlZkOTN3QW9CSFZGM00tRllOMkFDSnhRMktlYkpHVzlaSjk0VU9HOE1iUy1UTjJLRGc3b0tJYVY3Yzh0ZnB3SVc1SmNwU2ZNRnI1OXJYVllPWU1mSXBaNTkzWTNDaWFrME1XOUdIaGFiRVRBNFF3WFdLY1d2WHZqbW9uN2ktTlgydjAtME1YTmtaRGZVNUtmZWQ0YVpHMUxMYV9N?oc=5",
@@ -1532,20 +1546,6 @@
    "destacada": false,
    "primeraVez": "2026-10-24T01:44:27.869Z",
    "titulo_en": "What's going on with the wildlife? WWF warns of critical decline in America"
-  },
-  {
-   "id": "prensa-1bb5bq0",
-   "titulo": "WWF alerta por pérdida del 95 % de fauna silvestre en América Latina: ¿qué está en riesgo?",
-   "resumen": "",
-   "fecha": "2026-10-15T07:00:00.000Z",
-   "imagen": "",
-   "credito": "",
-   "enlace": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQbWRvZE9RUEJoM3VRTThiNVhQT09YSVhxc1lTMzBjTUxjWURVT2xLUDZQT1hPS0JzUGxyQUlRa1JxcENlNXRKanVDMmpGdFpnOURqd1Y1SlQzRmVpdWN4MjFMOVU0dWVlcGpmV3lPWGpqUC1uS0I5Nlo0TjIzRGg5aHdaa3pwQTNIYjNWY3BSYWdWZHhKRnhsQlRBWW1VTVZkNWtWYXQ5c2NpU1VMa2hWb0xLUlUwUDhQMkxWWtIB0AFBVV95cUxNTWpsN04tcTZPbHVhbVVQS05XZEF1VDhBaTE5eG5DODNsd1h2UW5xbUc4XzRneG1tVEJFSW1BamFkVlhxajROUlhmU1YzT2JXUnQ5TnpfX3hfc1FGNXJsMkZKSzZZZGp0dXZUOThBNl9scldlVm14YjdQUktDcGxOMF9aT1NxRVBicUpyTXZlWDFCa29uRTVlZlRibkNXZ0otVkVmUTRVTHQzcDN0R1VIRElSMjJxaUo0alExMmtxRm9fdUJPczhEZ1JRWkM5YUVj?oc=5",
-   "fuente": "Caracol Radio",
-   "tipo": "prensa",
-   "destacada": false,
-   "primeraVez": "2026-10-24T01:44:27.869Z",
-   "titulo_en": "WWF warns of loss of 95% of wildlife in Latin America: what is at risk?"
   }
  ],
  "videos": [
@@ -1664,7 +1664,7 @@
    "fecha": "2026-10-07T23:24:49+00:00",
    "canal": "WWF Colombia",
    "titulo_en": "Why is it raining so much and so hard? ⛈️",
-   "resumen_en": "Why is it raining so much and so heavily in the midst of the El Niño phenomenon?🔥⛈️🏜️🌡️ And what should we expect for the rest of the year? Our Director of Conservation and Governance, Carlos Mauricio Herrera, explains."
+   "resumen_en": "Why is it raining so much and so heavily in the middle of the El Niño phenomenon?🔥⛈️🏜️🌡️ And what should we expect for the rest of the year? Our Director of Conservation and Governance, Carlos Mauricio Herrera, explains."
   },
   {
    "id": "m1g-T1h5cLs",
