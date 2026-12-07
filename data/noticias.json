@@ -1,6 +1,6 @@
 {
- "actualizado": "2026-12-06T17:43:21.532Z",
- "actualizadoBogota": "6 de diciembre de 2026 a las 12:43 p. m.",
+ "actualizado": "2026-12-06T23:59:52.191Z",
+ "actualizadoBogota": "6 de diciembre de 2026 a las 6:59 p. m.",
  "fuentes": {
   "fotosInicio": 5,
   "wwfInicio": 3,
@@ -8,21 +8,20 @@
   "wwfRSS": 20,
   "prensa": 16,
   "prensaBing": 12,
-  "prensaAmbiente": 11,
-  "notasAbiertas": 1,
+  "prensaAmbiente": 12,
+  "notasAbiertas": 0,
   "fotosPrensa": 7,
-  "paginasConFoto": 12,
   "fotosGaleria": 80,
   "videosCanal": 24,
-  "traducciones": 0,
+  "traducciones": 25,
   "errorTraduccion": "google: HTTP 429",
   "rutas": {
-   "www.wwf.org.co": "directo",
+   "www.wwf.org.co": "api.allorigins.win",
    "news.google.com": "directo",
    "www.bing.com": "directo",
    "www.youtube.com": "directo"
   },
-  "segundos": 17
+  "segundos": 53
  },
  "wwf": [
   {
@@ -30,14 +29,16 @@
    "titulo": "Agenda 2040 de Acción de Plásticos en Colombia: la oportunidad ambiental, social y económica",
    "resumen": "Agenda 2040 de Acción de Plásticos en Colombia: la oportunidad ambiental, social y económica La hoja de ruta de esta agenda busca reducir significativamente las toneladas anuales de consumo y gestión de plásticos, y al mismo tiempo incrementar la circularidad de estos material…",
    "fecha": "2026-12-04T17:00:00.000Z",
-   "imagen": "https://wwflac.awsassets.panda.org/img/original/plasticoscelebraciones.png",
-   "credito": "© WWF",
+   "imagen": "https://wwflac.awsassets.panda.org/img/zacapa_julianhahne_50.webp",
+   "credito": "© WWF Colombia",
    "enlace": "https://www.wwf.org.co/?402571/Manejo-de-plasticos-en-Colombia-hacia-2040",
    "fuente": "WWF Colombia",
    "tipo": "wwf",
    "destacada": false,
    "primeraVez": "2026-12-06T17:43:21.532Z",
-   "fotoRevisada": true
+   "fotoRevisada": true,
+   "resumen_en": "2040 Plastics Action Agenda in Colombia: The Environmental, Social, and Economic Opportunity The roadmap for this agenda seeks to significantly reduce the annual tons of plastics consumed and managed, while increasing the circularity of these materials…",
+   "titulo_en": "2040 Plastics Action Agenda in Colombia: The Environmental, Social, and Economic Opportunity"
   },
   {
    "id": "wwf-402472",
@@ -52,7 +53,7 @@
    "destacada": false,
    "primeraVez": "2026-11-28T04:37:35.100Z",
    "fotoRevisada": true,
-   "resumen_en": "",
+   "resumen_en": "The evolution of nature tourism along the Jaguar Corridor in Guaviare This initiative, involving smallholder farmers, indigenous peoples, and peace signatories, promotes the protection of the jaguar's natural habitat and that of many other species. Fri, Nov 27, 2026 00:00:00 +0000",
    "titulo_en": "The evolution of nature tourism along the Jaguar Corridor in Guaviare"
   },
   {
@@ -69,7 +70,7 @@
    "primeraVez": "2026-11-25T00:02:21.025Z",
    "fotoRevisada": true,
    "titulo_en": "COP31: Insufficient results to address the climate emergency and phase out fossil fuels",
-   "resumen_en": ""
+   "resumen_en": "COP31: Insufficient results to address the climate emergency and phase out fossil fuels At a pivotal moment for global climate action, COP31 in Antalya, Turkey, did not yield sufficient results to address the climate emergency and keep global warming within the limit..."
   },
   {
    "id": "wwf-338910",
@@ -85,7 +86,7 @@
    "primeraVez": "2026-11-25T00:02:21.025Z",
    "fotoRevisada": true,
    "titulo_en": "The orchid, our emblematic flower",
-   "resumen_en": ""
+   "resumen_en": "The orchid, our emblematic flower. There are more than 4,000 species of orchids in Colombia, and over 30% of these species are endemic, meaning they are found only in Colombia, generally located in very unique regions and di Fri, Nov 20, 2026 00:00:00 +0000"
   },
   {
    "id": "wwf-402252",
@@ -100,7 +101,7 @@
    "destacada": false,
    "primeraVez": "2026-11-15T15:48:38.508Z",
    "titulo_en": "Bogotá and Medellín, the Colombian cities participating in We Love Cities",
-   "resumen_en": "",
+   "resumen_en": "Bogotá and Medellín, the Colombian cities participating in We Love Cities WWF's We Love Cities campaign once again provides a platform for citizens to express what they value about their cities and, especially, what changes they would like to promote. Vote for your favorite. Wed, 1…",
    "fotoRevisada": true
   },
   {
@@ -116,7 +117,7 @@
    "destacada": false,
    "primeraVez": "2026-11-15T15:48:38.508Z",
    "titulo_en": "WWF: COP31 must deliver results that go beyond negotiation",
-   "resumen_en": "",
+   "resumen_en": "WWF: COP31 must produce results that go beyond negotiation. The Conference of the Parties to be held in Türkiye must produce visible changes for people and maintain momentum in the face of the growing impacts of climate change. Fri, Nov 6, 2026 00:00…",
    "fotoRevisada": true
   },
   {
@@ -132,7 +133,7 @@
    "destacada": false,
    "primeraVez": "2026-11-05T00:15:56.829Z",
    "titulo_en": "COP17: WWF calls for turning global biodiversity commitments into concrete actions",
-   "resumen_en": "",
+   "resumen_en": "COP17: WWF calls for turning global biodiversity commitments into concrete actions COP17 on biodiversity is beginning in Armenia, where Colombia will hand over the presidency with several achievements. Promote urgent actions to accelerate the recovery of biodiversity…",
    "fotoRevisada": true
   },
   {
@@ -148,7 +149,7 @@
    "destacada": false,
    "primeraVez": "2026-11-05T00:15:56.829Z",
    "titulo_en": "Sustainability in Nariño: women at the center of the conservation of the territory",
-   "resumen_en": "",
+   "resumen_en": "Sustainability in Nariño: Women at the Center of Land Conservation More than 9,000 people in Nariño are seeking to promote sustainable solutions that improve livelihoods, restore degraded landscapes, and amplify women's voices in decision-making.…",
    "fotoRevisada": true
   },
   {
@@ -164,7 +165,7 @@
    "destacada": false,
    "primeraVez": "2026-11-05T00:15:56.829Z",
    "titulo_en": "The 40 recipes from the communities of Nariño that you can make at home",
-   "resumen_en": "",
+   "resumen_en": "The 40 recipes from the communities of Nariño that you can make at home The cookbook \"Cocina viva de La Cocha\" (The Living Cuisine of La Cocha) originated in the region and was written by its cooks. This work brings together flavors, stories, and practices that care for health, culture, and nature. Thu,…",
    "fotoRevisada": true
   },
   {
@@ -180,7 +181,7 @@
    "destacada": true,
    "primeraVez": "2026-11-05T00:15:56.829Z",
    "titulo_en": "Meet the young people who know the most about biodiversity in Colombia",
-   "resumen_en": "",
+   "resumen_en": "The Amazon and the Caribbean, the winning Colombian regions in Wild Wisdom 2026 Johan Jojoa, from the Amazon, and Carlos Guerrero, from the Caribbean, won the Wild Wisdom national grand final, which was held during Medellín's first Climate Week. Wed, Sep 30, 2026 00:00:00 +0000",
    "fotoRevisada": true
   },
   {
@@ -196,7 +197,7 @@
    "destacada": false,
    "primeraVez": "2026-11-05T00:15:56.829Z",
    "titulo_en": "PNN El Tuparro: 46 years of a giant of hope in the Colombian Orinoquia",
-   "resumen_en": "",
+   "resumen_en": "El Tuparro National Natural Park: 46 years of a giant of hope in Colombia's Orinoquía region The first national natural park in the Orinoquía region protects a heritage of biological and cultural diversity. Today, it envisions a future of community-based ecotourism and citizen science. Tue, …",
    "fotoRevisada": true
   },
   {
@@ -212,7 +213,7 @@
    "destacada": false,
    "primeraVez": "2026-11-05T00:15:56.829Z",
    "titulo_en": "Connecting, learning, co-creating and making science accessible: the path to knowledge sharing",
-   "resumen_en": "",
+   "resumen_en": "Connecting, learning, co-creating, and making science accessible: the path to knowledge sharing The Knowledge Management Platform for Forest Landscape Restoration (FLR) in South America, led by IUCN, seeks to ensure that knowledge circulates freely to empower…",
    "fotoRevisada": true
   },
   {
@@ -228,7 +229,7 @@
    "destacada": false,
    "primeraVez": "2026-11-05T00:15:56.829Z",
    "titulo_en": "'A biodiverse Colombia cannot be lethal to those who conserve it'",
-   "resumen_en": "",
+   "resumen_en": "\"A biodiverse Colombia cannot be lethal for those who conserve it.\" The protection of those who defend nature must be a national priority. However, according to the Global Witness report, the country has not been able to guarantee a safe environment for the exercise of...",
    "fotoRevisada": true
   },
   {
@@ -244,7 +245,7 @@
    "destacada": false,
    "primeraVez": "2026-11-05T00:15:56.829Z",
    "titulo_en": "Environmental Challenges for Congress in the Next Four Years",
-   "resumen_en": "",
+   "resumen_en": "Environmental challenges for Congress over the next four years. Congress members inherit an ongoing environmental agenda, consisting of recent laws that require regulation, budgeting, oversight, and a balance of powers to be implemented. Sun, Sep 13, 2026 00:00:00 …",
    "fotoRevisada": true
   },
   {
@@ -260,7 +261,7 @@
    "destacada": false,
    "primeraVez": "2026-11-05T00:15:56.829Z",
    "titulo_en": "An Amazon to know: the tourism that is born in the communities",
-   "resumen_en": "",
+   "resumen_en": "An Amazon to discover: Tourism that originates in the communities. Travel is not only seen as a way to explore the rainforest, but also as an opportunity to share culture, strengthen community leadership, and care for the land. Fri, Sep 11, 2026 00:00:00 …",
    "fotoRevisada": true
   },
   {
@@ -276,7 +277,7 @@
    "destacada": false,
    "primeraVez": "2026-11-05T00:15:56.829Z",
    "titulo_en": "Following the trail of the animals that inhabit the forest",
-   "resumen_en": "",
+   "resumen_en": "Following the trail of the animals that inhabit the forest In Caquetá, Putumayo, and Guaviare, farmers and indigenous people participate in monitoring birds and mammals. Each sighting is a small window into discovering the life that has always been there. Fri, Sep 4, 2026 00:…",
    "fotoRevisada": true
   },
   {
@@ -292,7 +293,7 @@
    "destacada": false,
    "primeraVez": "2026-11-05T00:15:56.829Z",
    "titulo_en": "Women rule and sustain the future of their territories in the Inirid River Star",
-   "resumen_en": "",
+   "resumen_en": "Women govern and sustain the future of their territories in the Inírida River Star. They are captains, monitors, fisherwomen, and guardians of invaluable knowledge. They make decisions to protect one of the most important wetlands in all of Colombia. Fri, Sep 4…",
    "fotoRevisada": true
   },
   {
@@ -405,7 +406,7 @@
    "destacada": false,
    "primeraVez": "2026-11-05T00:15:56.829Z",
    "titulo_en": "Why is good soil condition key to having healthy food at home?",
-   "resumen_en": "",
+   "resumen_en": "Why is healthy soil key to having healthy food at home? Indigenous peoples in Putumayo already apply various forms of knowledge to better conserve their soils and thus grow nutritious, high-quality food that reaches the tables of many people…",
    "fotoRevisada": true
   },
   {
@@ -437,7 +438,7 @@
    "destacada": true,
    "primeraVez": "2026-11-05T00:15:56.829Z",
    "titulo_en": "Living Planet Report 2026: data that drives us to reverse biodiversity loss",
-   "resumen_en": "",
+   "resumen_en": "Living Planet Report 2026: Data that drive us to reverse biodiversity loss Latin America and the Caribbean have seen the largest declines in the average size of monitored wildlife populations. In Colombia, populations of Atlantic bluefin tuna…",
    "fotoRevisada": true
   },
   {
@@ -453,7 +454,7 @@
    "destacada": false,
    "primeraVez": "2026-11-05T00:15:56.829Z",
    "titulo_en": "Climate Week Medellín: declaration signed to protect urban and peri-urban natural areas",
-   "resumen_en": "",
+   "resumen_en": "Climate Week Medellín: Authorities from Medellín, Bogotá, and Miami sign declaration to protect urban and peri-urban natural areas. Following the signing, they will work to generate technical evidence on the contribution of urban protected areas to health, connectivity, and reduction...",
    "fotoRevisada": true
   }
  ],
@@ -1630,7 +1631,7 @@
    "fecha": "2026-10-16T17:31:41+00:00",
    "canal": "WWF Colombia",
    "titulo_en": "After being looted, the turtles return to their nests",
-   "resumen_en": "For years, green turtle nests were raided and the hatchlings were left unprotected. But hope has its own form of patience. Communities protected and restored nesting beaches, while"
+   "resumen_en": "For years, green sea turtle nests were raided and the hatchlings were left unprotected. But hope has its own form of patience. Communities protected and restored nesting beaches, while"
   },
   {
    "id": "ax4XzEjgk7w",
@@ -1666,7 +1667,7 @@
    "fecha": "2026-10-07T23:24:49+00:00",
    "canal": "WWF Colombia",
    "titulo_en": "Why is it raining so much and so hard? ⛈️",
-   "resumen_en": ""
+   "resumen_en": "Why is it raining so much and so heavily in the midst of the El Niño phenomenon?🔥⛈️🏜️🌡️ And what should we expect for the rest of the year? Our Director of Conservation and Governance, Carlos Mauricio Herrera, explains."
   },
   {
    "id": "m1g-T1h5cLs",
