@@ -1,24 +1,26 @@
 {
- "actualizado": "2026-12-10T08:07:39.312Z",
- "actualizadoBogota": "10 de diciembre de 2026 a las 3:07 a. m.",
+ "actualizado": "2026-12-11T01:52:45.237Z",
+ "actualizadoBogota": "10 de diciembre de 2026 a las 8:52 p. m.",
  "fuentes": {
   "wwfInicio": "error: bloqueado y sin respaldo",
   "wwfNoticias": "error: sitio no disponible en esta corrida",
   "wwfRSS": "error: sitio no disponible en esta corrida",
-  "prensa": 19,
+  "prensa": 23,
   "prensaBing": 12,
-  "prensaAmbiente": 10,
+  "prensaAmbiente": 12,
   "notasAbiertas": 0,
-  "fotosPrensa": 9,
+  "fotosPrensa": 10,
+  "paginasConFoto": 0,
   "fotosGaleria": 80,
   "videosCanal": 24,
-  "traducciones": 6,
+  "traducciones": 7,
+  "errorTraduccion": "google: HTTP 429",
   "rutas": {
    "news.google.com": "directo",
    "www.bing.com": "directo",
    "www.youtube.com": "directo"
   },
-  "segundos": 39
+  "segundos": 45
  },
  "wwf": [
   {
@@ -457,6 +459,48 @@
  ],
  "prensa": [
   {
+   "id": "prensa-1kgjtbz",
+   "titulo": "¿Viaja por carretera este fin de año? Tenga en cuenta a los animales que cruzan las vías",
+   "resumen": "",
+   "fecha": "2026-12-11T00:28:46.000Z",
+   "imagen": "https://www.bing.com/th?id=ONUT.EhWuVHgKCNVzqeLNSdNWwg&pid=News",
+   "credito": "© El Espectador on MSN",
+   "enlace": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOMGVlQTF1QWFUc2UtNUxLT3V2Um9DekxDWkY1QnNPNVRyQnFTYXFOMTFPY2ZxODBqazZBWktkQWVGeWZHdXJkakxZWnY5SkR5bENHVDBYRjdLZWJqeDdkRjlQeFlqUk84OGhtVHRRX28wM1N1bFYzYTBvdVdPU0c4UlVKODVkbDZZNEppVXNFa0ljTTYtemZxTVlYY0hiUU5Jd2NqWkxoRTRLMFZZVl9sTzVPMjV3TlNOY01vYkE1Sm91TVNCLTJ5QmRR0gHeAUFVX3lxTE5aNnZCOE81cmozU0FyeHZ5UFBVUkozRnZnejZuTFo0SUN5NnRnaVRBa2dkUDlsSHR5aFZEU0NNRE5QQ284ajc4Qk1TcFJJN3k3WGdmVmJFTXNxaV8xWExRUFUzVHhHN2F6TW4wWUxNM0xIeGhnYXF2aG5nOGMxczRWejJwQzA2THVJRW1TQlprMmVZM1BpTC1yclpjMHFGS0FCYTNsMzBWWTR5Zl9yXzF6R3k1TW5DRUlmSWgwX0hKV09zaGRhZWNyRF9YVlJCcnc1OGdGWkRLVnpOMjRjQQ?oc=5",
+   "fuente": "El Espectador",
+   "tipo": "prensa",
+   "destacada": false,
+   "primeraVez": "2026-12-11T01:52:45.237Z",
+   "titulo_en": "Are you traveling by road this holiday season? Be aware of animals crossing the road"
+  },
+  {
+   "id": "prensa-19wtq4x",
+   "titulo": "Colombia presentó el programa por la conservación de los felinos silvestres",
+   "resumen": "",
+   "fecha": "2026-12-10T21:03:19.000Z",
+   "imagen": "",
+   "credito": "",
+   "enlace": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9KdnJ5VlNmMUhTV1Q1UllfcnJYNU4wTVhJM0F2dDBHSUtNRWRVWU1TU1MzdWpWdVU3QWJtRDRIR3FEM3FFblk3bmxINDBmNWE0d0c0MDhmWlRMQWhfZ3BZSlZZQ1ZMTFNqbEpkeWFicUpSRnl4STk4cEdqWQ?oc=5",
+   "fuente": "WWF Colombia",
+   "tipo": "prensa",
+   "destacada": false,
+   "primeraVez": "2026-12-11T01:52:45.237Z",
+   "titulo_en": "Colombia presented the program for the conservation of wild cats"
+  },
+  {
+   "id": "prensa-i48hiu",
+   "titulo": "Colombia presenta hoja de ruta para reducir los residuos mal gestionados y elevar el reciclaje del 13% al 59%",
+   "resumen": "",
+   "fecha": "2026-12-10T10:08:39.000Z",
+   "imagen": "",
+   "credito": "",
+   "enlace": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPa3dkNmlRSjA3cExlVEs1ZnUxZFg4S3Zja3ZHeEFBem52QVdTTTRrYlhnVGNuQ2t4a2VtOFJEaFg0UklzVnBZaWYydk9ZMUFGSUlvY1o0TEVmNS1tMlhGdGdjY3lodDhOb2szX2tyOGdTcFZjdUtoaEtKRjBBNmtrbXhSMHBPOGdQZERNS1p4Vk82TTd2RjV6Sld5VkZUM3p3dk5aRndrc200UkRVaXJrenNUNi03MDlrTkJlRFMzWkRzZFpMZGlBOWVUM29rZw?oc=5",
+   "fuente": "Latam Mobility",
+   "tipo": "prensa",
+   "destacada": false,
+   "primeraVez": "2026-12-11T01:52:45.237Z",
+   "titulo_en": "Colombia presents roadmap to reduce poorly managed waste and increase recycling from 13% to 59%"
+  },
+  {
    "id": "prensa-1p44nhf",
    "titulo": "AMDECRUZ y WWF-Bolivia promueven infraestructura vial compatible con la biodiversidad",
    "resumen": "",
@@ -628,7 +672,7 @@
    "id": "prensa-wfab3j",
    "titulo": "El negocio de invertir en la naturaleza: la oportunidad que tiene Colombia por delante",
    "resumen": "",
-   "fecha": "2026-12-01T00:04:52.000Z",
+   "fecha": "2026-11-30T08:00:00.000Z",
    "imagen": "",
    "credito": "",
    "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOSmJCRjZOQ2NNRW56NTU1R2lNY2gxY1Q1VzV0TWJnRnBabXZUeW9vWjFuMF9YNTNqdzJna0pBQkp2YzRsUjFfRmNKS3l4OE9hV2tqaHRwYzU4YVRwdGFMQUItcVloM1R0WWpwYnJqdFBqeTFtR2k4V2d2Y0g3bmljblV1QW8wV1VabWZEWW5Mckw5WWU0a0dIRjhEVWQ2ZVFKQ1NiTGxPQ2ZVeUVLM2p5cFNRVWM3LTREYzRtUTZpMjRtSWUxNFZJ?oc=5",
@@ -1504,48 +1548,6 @@
    "destacada": false,
    "primeraVez": "2026-10-24T01:44:27.869Z",
    "titulo_en": "Living Landscapes: Communities, Memory and Conservation"
-  },
-  {
-   "id": "prensa-1b3iium",
-   "titulo": "‘COP17 de biodiversidad debe acelerar implementación y ofrecer resultados en lugar de promesas’",
-   "resumen": "",
-   "fecha": "2026-10-19T07:00:00.000Z",
-   "imagen": "",
-   "credito": "",
-   "enlace": "https://news.google.com/rss/articles/CBMid0FVX3lxTE14Rk1WbThDSGg2WWdiZ1hjbnFqLWJKTXJqTWVxT0VxLV9VcDhHb0NTM2Z0ZlM2MXVCTTBNb1NoR0txWENiOGczQTA4S2d4Q0JIV29KS19pLUh6SHY2c3JiQlRPRDdiUHVfSHJoUnFZV2JLMm55ZDlF?oc=5",
-   "fuente": "WWF Colombia",
-   "tipo": "prensa",
-   "destacada": false,
-   "primeraVez": "2026-10-24T01:44:27.869Z",
-   "titulo_en": "‘Biodiversity COP17 must accelerate implementation and deliver results rather than promises’"
-  },
-  {
-   "id": "prensa-185graa",
-   "titulo": "Las poblaciones de fauna silvestre disminuyeron un 73 % en 52 años, según informe de WWF",
-   "resumen": "",
-   "fecha": "2026-10-18T07:00:00.000Z",
-   "imagen": "",
-   "credito": "",
-   "enlace": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNTjVGQlRwbEZGLXVQVEpCODBWUlZqU0xWV3BBeE9rM1VuYmtPaTc4WEVNVEQ0c2d3QnNUMVYwYVBSczRjRGlRRU5idUM0SkNSbWFlcjFHd3NyVlJ4R2hDeWZBeHBLWmpyVWNzMENWaEpDb3NXLWxoeVZ3WFJnT3lSYjBERUhHR3NITE5RRDNpTUFYa2o2SHRFb3hfZ0E0SmcyZ1c4RVdiZGw4bUdTZWp1NVlDVWFvTXVEZ080NTAzQlNSdWZ1UlhpWEJB0gHKAUFVX3lxTFBvVW51clFqVTNiT0tvelNMTmtkTnBqNk1iNUhfNTlnNXlyR0Z3TkcwcUxyM09scWNYNHczTVhwTVUzb29PZWtPZU8xV2ExX3BDWXJJbEE4TGhNaHU1MGtGQWZreDNOQmdibFBkVmlpR0d0dHhzSnJmZENpejVNb21ody1WbFp5aWJQdmgwb3lMeFp4MDlDTEtDbEN5LWhOYXZyT19td0dwRUwyQnVSekQ5SnRoRjdibWRDa053ZXA4blFINXdxcFktZXc?oc=5",
-   "fuente": "Noticias RCN",
-   "tipo": "prensa",
-   "destacada": false,
-   "primeraVez": "2026-10-24T01:44:27.869Z",
-   "titulo_en": "Wildlife populations decreased by 73% in 52 years, according to WWF report"
-  },
-  {
-   "id": "prensa-7r9y2n",
-   "titulo": "En video quedó registrada la visita de un de oso andino joven en los Farallones de Cali",
-   "resumen": "",
-   "fecha": "2026-10-17T07:00:00.000Z",
-   "imagen": "",
-   "credito": "",
-   "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOOTZablBYbi1ZdzFFeGlZalFiYnFQMDEwd0pURFFHVnRiSVlGZ3ZWQkRvejZTTXlSTGRrREoyMVZyeUxaQ2VvVGwtdUZQQWpnLXp2N3NMUXNDZzNrMEc4VFhyY1NIZk1vZlN2UEhCVkVhUFczcFNlZTdaQTI2QXpzMTdsUjI5YXhBR0EzSDhGb0hydmxKdDBkRkZyYVlhOXNuMGNOZHJ6WTNpWmotalp6bnduaHRCbEE5SkFLUnZ1MkdPTWJlRmlCQXJGQdIB3wFBVV95cUxQYzVnUlNuYUJqclROcnJpMEdaZGRZRWRkUTJBZXVya2EyZmdDSllSU0dLaDZDYW1YMmFfLTEzRGlyLUNkcXZfSG9rMThJZ0diR0lBcEE4ZVhZVmtXby1HVjBEWlFVX3FqejcyYU1NQ2pLcGxhaXBnRUIyMUs0ZnlSRUhraEIyazhXd0VLeUhoQ0VoRHFFRTdNbmtpUlA1alRPbUxOSFlHSU9BMWlRbkJQcU9hVEZieGJNcGdoMldvQlVCc2lIcnpxenFhTGpheU9XRUlDRExnZEdQMV91eGVn?oc=5",
-   "fuente": "El Espectador",
-   "tipo": "prensa",
-   "destacada": false,
-   "primeraVez": "2026-10-24T21:28:45.578Z",
-   "titulo_en": "The visit of a young Andean bear in the Farallones of Cali was recorded on video"
   }
  ],
  "videos": [
@@ -1628,7 +1630,7 @@
    "fecha": "2026-10-16T17:31:41+00:00",
    "canal": "WWF Colombia",
    "titulo_en": "After being looted, the turtles return to their nests",
-   "resumen_en": "For years, green turtle nests were raided and hatchlings were left unprotected. But hope has its own form of patience. Communities protected and restored nesting beaches, while"
+   "resumen_en": "For years, green sea turtle nests were raided and the hatchlings were left unprotected. But hope has its own form of patience. Communities protected and restored nesting beaches, while"
   },
   {
    "id": "ax4XzEjgk7w",
@@ -1664,7 +1666,7 @@
    "fecha": "2026-10-07T23:24:49+00:00",
    "canal": "WWF Colombia",
    "titulo_en": "Why is it raining so much and so hard? ⛈️",
-   "resumen_en": "Why is it raining so much and so hard in the middle of the El Niño Phenomenon?🔥⛈️🏜️🌡️ And what should we expect for the rest of the year? Our Director of Conservation and Governance, Carlos Mauricio Herrera, explains it."
+   "resumen_en": "Why is it raining so much and so heavily in the midst of the El Niño phenomenon?🔥⛈️🏜️🌡️ And what should we expect for the rest of the year? Our Director of Conservation and Governance, Carlos Mauricio Herrera, explains."
   },
   {
    "id": "m1g-T1h5cLs",
@@ -1772,7 +1774,7 @@
    "fecha": "2024-06-17T11:26:11+00:00",
    "canal": "WWF Colombia",
    "titulo_en": "A Peace-Building Experience With Nature in the Amazon Forest",
-   "resumen_en": "The Protected Areas & Peace program is a determined and joint commitment to this recovery of the territory with the help of rural communities and their economic development. Thanks to this process, families have changed"
+   "resumen_en": "The Protected Areas & Peace program is a determined and joint commitment to this recovery of the territory with the help of rural communities and their economic development. Thanks to this process, families have changed."
   },
   {
    "id": "Y_fdynBIm2k",
@@ -1790,7 +1792,7 @@
    "fecha": "2023-10-12T19:52:57+00:00",
    "canal": "WWF Colombia",
    "titulo_en": "The Story of Elsy | Before and After Conservation | WWF Colombia",
-   "resumen_en": "For over 30 years, Elsy Alvear has dedicated herself to bringing eleven barren mountains back to life. Her motivation has been to repair the damage caused by extractive activities that she and her family were responsible for"
+   "resumen_en": "For over 30 years, Elsy Alvear has dedicated herself to bringing a once-barren mountain back to life. Her motivation has been to repair the damage caused by extractive activities for which she and her family were responsible."
   },
   {
    "id": "hKe4LPgTUww",
