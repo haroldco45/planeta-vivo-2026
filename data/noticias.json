@@ -1,6 +1,6 @@
 {
- "actualizado": "2026-12-11T17:51:11.855Z",
- "actualizadoBogota": "11 de diciembre de 2026 a las 12:51 p. m.",
+ "actualizado": "2026-12-12T09:16:41.415Z",
+ "actualizadoBogota": "12 de diciembre de 2026 a las 4:16 a. m.",
  "fuentes": {
   "wwfInicio": "error: bloqueado y sin respaldo",
   "wwfNoticias": "error: sitio no disponible en esta corrida",
@@ -13,14 +13,14 @@
   "paginasConFoto": 0,
   "fotosGaleria": 80,
   "videosCanal": 24,
-  "traducciones": 8,
+  "traducciones": 6,
   "errorTraduccion": "google: HTTP 429",
   "rutas": {
    "news.google.com": "directo",
    "www.bing.com": "directo",
    "www.youtube.com": "directo"
   },
-  "segundos": 44
+  "segundos": 35
  },
  "wwf": [
   {
@@ -459,6 +459,34 @@
  ],
  "prensa": [
   {
+   "id": "prensa-1v66a41",
+   "titulo": "Plan de Manejo del Parque Entrenubes refuerza la conservación de este ecosistema de Bogotá",
+   "resumen": "",
+   "fecha": "2026-12-12T06:03:38.000Z",
+   "imagen": "",
+   "credito": "",
+   "enlace": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOVVdMd3ZZc2F4R1pqcnBEOXJBdWdYazlIVFJwSDlFUVk4cUlhcC00VzJoY2QxTlJNM1BVQkR2RnYzVzJkS0FuV3dtM1RRLTNmOFRYdlB1dEtqaU1MdVJwRFZTdm5ZVTl1VVZrM1hqQ2dubk11YkRrdTEyeF9pN2lTS0ZCLW1FQlNXZ2h2LTVZa2prUHltdXZCb04weDlxOXBQSXVBckxtMFBIZS1aR3A5S2xXR0c?oc=5",
+   "fuente": "Bogota.gov.co",
+   "tipo": "prensa",
+   "destacada": false,
+   "primeraVez": "2026-12-11T17:51:11.855Z",
+   "titulo_en": "The Entrenubes Park Management Plan reinforces the conservation of this ecosystem in Bogotá"
+  },
+  {
+   "id": "prensa-1wg7fd7",
+   "titulo": "Plan de Manejo de Entrenubes define la ruta para conservarlo",
+   "resumen": "",
+   "fecha": "2026-12-11T18:00:00.000Z",
+   "imagen": "",
+   "credito": "",
+   "enlace": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQQnhfRkJZbzNSM1Y3MWRma29pWkd1dDB5LS1TU01ZQjUzLWRIdFNJRkNpS2ZoRlRNbEVOYmlqRURjb1loRVJfZUFjVDRnLUJKVHpnbWRnLXhxQk9vaFZ2WWcyYjVKQVpXZVlXSEhqY3gxNGN5RnIxNFZ1SFZRakxXeUp6MVU0YXg2N2NEYTBoSUFkZw?oc=5",
+   "fuente": "Kienyke",
+   "tipo": "prensa",
+   "destacada": false,
+   "primeraVez": "2026-12-12T09:16:41.415Z",
+   "titulo_en": "The Entrenubes Management Plan defines the route for its conservation"
+  },
+  {
    "id": "prensa-1x34v73",
    "titulo": "Bogotá presenta el nuevo Plan de Manejo para la conservación del Parque Distrital Ecológico de Montaña Entrenubes",
    "resumen": "",
@@ -471,20 +499,6 @@
    "destacada": false,
    "primeraVez": "2026-12-11T17:51:11.855Z",
    "titulo_en": "Bogotá presents the new Management Plan for the conservation of the Entrenubes Mountain Ecological District Park"
-  },
-  {
-   "id": "prensa-1v66a41",
-   "titulo": "Plan de Manejo del Parque Entrenubes refuerza la conservación de este ecosistema de Bogotá",
-   "resumen": "",
-   "fecha": "2026-12-11T10:00:00.000Z",
-   "imagen": "",
-   "credito": "",
-   "enlace": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOVVdMd3ZZc2F4R1pqcnBEOXJBdWdYazlIVFJwSDlFUVk4cUlhcC00VzJoY2QxTlJNM1BVQkR2RnYzVzJkS0FuV3dtM1RRLTNmOFRYdlB1dEtqaU1MdVJwRFZTdm5ZVTl1VVZrM1hqQ2dubk11YkRrdTEyeF9pN2lTS0ZCLW1FQlNXZ2h2LTVZa2prUHltdXZCb04weDlxOXBQSXVBckxtMFBIZS1aR3A5S2xXR0c?oc=5",
-   "fuente": "Bogota.gov.co",
-   "tipo": "prensa",
-   "destacada": false,
-   "primeraVez": "2026-12-11T17:51:11.855Z",
-   "titulo_en": "The Entrenubes Park Management Plan reinforces the conservation of this ecosystem in Bogotá"
   },
   {
    "id": "prensa-1kgjtbz",
@@ -611,6 +625,20 @@
    "destacada": false,
    "primeraVez": "2026-12-05T01:38:08.634Z",
    "titulo_en": "These are the 12 endangered animal species in Colombia"
+  },
+  {
+   "id": "prensa-1b0f9vv",
+   "titulo": "CODS Analiza Informe Planeta Vivo WWF 2026 - Analista invitado: Daniel Cadena",
+   "resumen": "",
+   "fecha": "2026-12-04T20:40:28.000Z",
+   "imagen": "",
+   "credito": "",
+   "enlace": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPdGJjSzJDTnY2Y0JrUzlDaW52SDF4Mkc2S1NKTUE5THdtcERISlltYUN4LU9xaVRIWG5fdmE1SzRtSnA3R01zRHJ3bG9RV3dReGRDc2FjSWJXcHJyczIxUjltMHBMclFySlNvNUN6RjB1NHpGajdrMlJYM3NmSVE1QjJCaTdKU2l1ZHV3SFlxRHBLM2VsZmNJa2pPbkstOW45emh0clotTVQxZlJYbThlUS1XdHM3UHBkS21QTjBfTFNONXBSWklnMDM0Rjg?oc=5",
+   "fuente": "Universidad de los Andes",
+   "tipo": "prensa",
+   "destacada": false,
+   "primeraVez": "2026-12-12T09:16:41.415Z",
+   "titulo_en": "CODS Analyzes WWF Living Planet Report 2026 - Guest Analyst: Daniel Cadena"
   },
   {
    "id": "prensa-1mpw24b",
@@ -1534,34 +1562,6 @@
    "destacada": false,
    "primeraVez": "2026-10-28T00:22:27.903Z",
    "titulo_en": "COP17: Latin America and the Caribbean leadership pause in biodiversity negotiations"
-  },
-  {
-   "id": "prensa-lil35f",
-   "titulo": "Agricultura regenerativa: una apuesta por recuperar los suelos y transformar el desarrollo rural en Colombia",
-   "resumen": "",
-   "fecha": "2026-10-22T07:00:00.000Z",
-   "imagen": "",
-   "credito": "",
-   "enlace": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPMnpFNm0td003Y2cxYXRjd3AyTXFUTldDc1k3b0pFTUpuR01FZklGejE2bV9QVzJKZF8xcTFaVmVySDFkQ0c4eVYwOUdiM1k3MEN4MVNQSjFTWTVOcy1OdVhqd3FXeFk2ZjgwX01JTUNnd0xBVFRZelZ0UC1pdlZ3QUtNVkR3WlJKSjNzeU91clI2VS1hRmhySTBUVVJSaDFVR3EwQTZGNmFlMnNOUzk0N2VRU2FrRnZ1WkJ0b1RwTVBLaEZORlJQdjJBNmkzZGpHdGVvVWNQbE9LQndwclpzZUMtazRMTDMyX3N4UA?oc=5",
-   "fuente": "Food and Agriculture Organization",
-   "tipo": "prensa",
-   "destacada": false,
-   "primeraVez": "2026-10-26T07:38:51.850Z",
-   "titulo_en": "Regenerative agriculture: a commitment to recovering soils and transforming rural development in Colombia"
-  },
-  {
-   "id": "prensa-11ejexk",
-   "titulo": "WWF España pide al Gobierno acelerar las medidas para frenar la pérdida de biodiversidad de cara a 2030",
-   "resumen": "",
-   "fecha": "2026-10-21T07:00:00.000Z",
-   "imagen": "",
-   "credito": "",
-   "enlace": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQcjUzeHNqLV9PbzNjS0VWdC1VU3VwTWFOR3IzMkZ0LTc5WDNTV3B3R3RpVG5EZ18yWHl6WGdzYTlGNGRsUnp5b1ktWU15LUFHeC1ZYmVMMlFSNkNxbGdYNGtOcXdFWTRDOWlFSGpyOFpXTFNYUlo3UHE5Y3BOV1llTDd6TjJVV2s2Q2h3N3l3M2xONUx3b1FFeHZ2c3RPd2VycGVHQjA5a2Fkd3hJXzZUNzJ0QzNSLTZOMnMxeU45NDJFM2hHckU4bXRRemNJSjZmZ3pHQWtrR3RwTUlFc25EMDRnMUNxRTJELTFzVNIBhwJBVV95cUxPblBxenJqTFFIb1hvdlBZQWxLVXk1M1FYMVF6MXJzS0VmNE9vdm9BXy1Hb0xqQlotTGd5RVNIV2hrY01wM0lLSHY0RmdHR3ZGTFpBMDYwQmg5YWRZQXZHV1BsbGw0UHhXazZLcGFuQWthSmVzWmhEV0NYYlN1Z3FzRUd3aF9QNUZ4UktSUGgyblFKb3dWd1ZBWWxzTWtlWElVdXNZcGpvaDNTNkN4cjByQk9nVlFMbUJ2MTg5QXNYVTlZYmJEcERRNFl3WHNxSkdfUWpGT3ZkUEFDUDRvQ2RUX3hFaEw0eklOcDg0TG5nWm9iaDRtSU1WZENYU2VoRGIwZVF4ZVRQZw?oc=5",
-   "fuente": "Infobae",
-   "tipo": "prensa",
-   "destacada": false,
-   "primeraVez": "2026-10-24T01:44:27.869Z",
-   "titulo_en": "WWF Spain calls on the Government to accelerate measures to halt the loss of biodiversity by 2030"
   }
  ],
  "videos": [
