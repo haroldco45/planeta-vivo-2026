@@ -1,26 +1,26 @@
 {
- "actualizado": "2026-12-13T01:26:30.189Z",
- "actualizadoBogota": "12 de diciembre de 2026 a las 8:26 p. m.",
+ "actualizado": "2026-12-13T14:56:30.874Z",
+ "actualizadoBogota": "13 de diciembre de 2026 a las 9:56 a. m.",
  "fuentes": {
   "wwfInicio": "error: bloqueado y sin respaldo",
   "wwfNoticias": "error: sitio no disponible en esta corrida",
   "wwfRSS": "error: sitio no disponible en esta corrida",
-  "prensa": 22,
+  "prensa": 20,
   "prensaBing": 12,
-  "prensaAmbiente": 13,
+  "prensaAmbiente": 12,
   "notasAbiertas": 0,
   "fotosPrensa": 11,
   "paginasConFoto": 0,
   "fotosGaleria": 80,
   "videosCanal": 24,
-  "traducciones": 5,
+  "traducciones": 4,
   "errorTraduccion": "google: HTTP 429",
   "rutas": {
    "news.google.com": "directo",
    "www.bing.com": "directo",
    "www.youtube.com": "directo"
   },
-  "segundos": 28
+  "segundos": 25
  },
  "wwf": [
   {
