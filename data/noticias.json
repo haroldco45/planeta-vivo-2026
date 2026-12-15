@@ -1,34 +1,31 @@
 {
- "actualizado": "2026-12-15T01:02:28.714Z",
- "actualizadoBogota": "14 de diciembre de 2026 a las 8:02 p. m.",
+ "actualizado": "2026-12-15T20:46:44.781Z",
+ "actualizadoBogota": "15 de diciembre de 2026 a las 3:46 p. m.",
  "fuentes": {
-  "fotosInicio": 5,
-  "wwfInicio": 3,
-  "wwfNoticias": 3,
-  "wwfRSS": 20,
-  "prensa": 23,
+  "wwfInicio": "error: bloqueado y sin respaldo",
+  "wwfNoticias": "error: sitio no disponible en esta corrida",
+  "wwfRSS": "error: sitio no disponible en esta corrida",
+  "prensa": 24,
   "prensaBing": 12,
-  "prensaAmbiente": 12,
-  "notasAbiertas": 1,
-  "fotosPrensa": 11,
-  "paginasConFoto": 12,
+  "prensaAmbiente": 13,
+  "notasAbiertas": 0,
+  "fotosPrensa": 10,
   "fotosGaleria": 80,
   "videosCanal": 24,
-  "traducciones": 27,
+  "traducciones": 10,
   "errorTraduccion": "google: HTTP 429",
   "rutas": {
-   "www.wwf.org.co": "directo",
    "news.google.com": "directo",
    "www.bing.com": "directo",
    "www.youtube.com": "directo"
   },
-  "segundos": 53
+  "segundos": 35
  },
  "wwf": [
   {
    "id": "wwf-402653",
    "titulo": "Colombia presentó el programa por la conservación de los felinos silvestres",
-   "resumen": "Colombia presentó el programa por la conservación de los felinos silvestres Para el 2050, se busca proteger las poblaciones de estos animales y los paisajes de los que dependen. La apuesta vincula conservación con agua, biodiversidad, conectividad de ecosistemas y trabajo art …",
+   "resumen": "",
    "fecha": "2026-12-10T17:00:00.000Z",
    "imagen": "https://wwflac.awsassets.panda.org/img/original/jaguar-felinos-colombia.png",
    "credito": "© WWF",
@@ -39,12 +36,12 @@
    "primeraVez": "2026-12-15T01:02:28.714Z",
    "fotoRevisada": true,
    "titulo_en": "Colombia presented the program for the conservation of wild cats",
-   "resumen_en": "Colombia presented the program for the conservation of wild cats. By 2050, the goal is to protect the populations of these animals and the landscapes on which they depend. The initiative links conservation with water, biodiversity, ecosystem connectivity, and artistic work …"
+   "resumen_en": ""
   },
   {
    "id": "wwf-402571",
    "titulo": "Agenda 2040 de Acción de Plásticos en Colombia: la oportunidad ambiental, social y económica",
-   "resumen": "Agenda 2040 de Acción de Plásticos en Colombia: la oportunidad ambiental, social y económica La hoja de ruta de esta agenda busca reducir significativamente las toneladas anuales de consumo y gestión de plásticos, y al mismo tiempo incrementar la circularidad de estos material…",
+   "resumen": "",
    "fecha": "2026-12-04T17:00:00.000Z",
    "imagen": "https://wwflac.awsassets.panda.org/img/zacapa_julianhahne_50.webp",
    "credito": "© WWF Colombia",
@@ -54,13 +51,13 @@
    "destacada": false,
    "primeraVez": "2026-12-06T17:43:21.532Z",
    "fotoRevisada": true,
-   "resumen_en": "2040 Plastics Action Agenda in Colombia: The Environmental, Social, and Economic Opportunity The roadmap for this agenda seeks to significantly reduce the annual tons of plastics consumed and managed, while increasing the circularity of these materials…",
+   "resumen_en": "",
    "titulo_en": "2040 Plastics Action Agenda in Colombia: The Environmental, Social, and Economic Opportunity"
   },
   {
    "id": "wwf-402472",
    "titulo": "La evolución del turismo de naturaleza por el Corredor del Jaguar en el Guaviare",
-   "resumen": "La evolución del turismo de naturaleza por el Corredor del Jaguar en el Guaviare A partir de esta práctica con campesinos, pueblos indígenas y firmantes de paz se promueve la protección del espacio natural del jaguar y de muchas otras especies. Fri, 27 Nov 2026 00:00:00 +0000",
+   "resumen": "",
    "fecha": "2026-11-27T17:00:00.000Z",
    "imagen": "https://wwflac.awsassets.panda.org/img/turismoguaviare.webp",
    "credito": "© WWF Colombia",
@@ -70,13 +67,13 @@
    "destacada": false,
    "primeraVez": "2026-11-28T04:37:35.100Z",
    "fotoRevisada": true,
-   "resumen_en": "The evolution of nature tourism along the Jaguar Corridor in Guaviare This practice with farmers, indigenous peoples, and peace signatories promotes the protection of the jaguar's natural habitat and that of many other species. Fri, Nov 27, 2026 00:00:00 +0000",
+   "resumen_en": "",
    "titulo_en": "The evolution of nature tourism along the Jaguar Corridor in Guaviare"
   },
   {
    "id": "wwf-402398",
    "titulo": "COP31: resultados insuficientes para responder a urgencia climática y abandonar combustibles fósiles",
-   "resumen": "COP31: resultados insuficientes para responder a urgencia climática y abandonar combustibles fósiles En un momento decisivo para la acción climática global, en Antalya (Turquía) no hubo resultados suficientes para responder y mantener el calentamiento global dentro del límite …",
+   "resumen": "",
    "fecha": "2026-11-23T17:00:00.000Z",
    "imagen": "https://wwflac.awsassets.panda.org/img/cierrecop31.webp",
    "credito": "© WWF Colombia",
@@ -87,12 +84,12 @@
    "primeraVez": "2026-11-25T00:02:21.025Z",
    "fotoRevisada": true,
    "titulo_en": "COP31: Insufficient results to address the climate emergency and phase out fossil fuels",
-   "resumen_en": "COP31: Insufficient results to address the climate emergency and phase out fossil fuels At a pivotal moment for global climate action, COP31 in Antalya, Turkey, did not yield sufficient results to address the climate emergency and keep global warming within the limit..."
+   "resumen_en": ""
   },
   {
    "id": "wwf-338910",
    "titulo": "La orquídea, nuestra flor emblemática",
-   "resumen": "La orquídea, nuestra flor emblemática En Colombia existen más de 4.000 especies de orquídeas, más del 30 % de estas especies son endémicas, es decir, solo se encuentran en Colombia, generalmente localizadas en regiones muy singulares y di Fri, 20 Nov 2026 00:00:00 +0000",
+   "resumen": "",
    "fecha": "2026-11-20T17:00:00.000Z",
    "imagen": "https://wwflac.awsassets.panda.org/img/sobralia_imavieirae__andre_cardoso_2.webp",
    "credito": "© WWF Colombia",
@@ -103,12 +100,12 @@
    "primeraVez": "2026-11-25T00:02:21.025Z",
    "fotoRevisada": true,
    "titulo_en": "The orchid, our emblematic flower",
-   "resumen_en": "The orchid, our emblematic flower. There are more than 4,000 species of orchids in Colombia, and over 30% of these species are endemic, meaning they are found only in Colombia, generally located in very unique regions and di Fri, Nov 20, 2026 00:00:00 +0000"
+   "resumen_en": ""
   },
   {
    "id": "wwf-402252",
    "titulo": "Bogotá y Medellín, las ciudades colombianas participantes en We Love Cities",
-   "resumen": "Bogotá y Medellín, las ciudades colombianas participantes en We Love Cities La campaña We Love Cities de WWF nuevamente abre un espacio para que las ciudadanía exprese qué valoran de sus ciudades y, especialmente, qué cambios les gustaría impulsar. Vota por tu favorita. Wed, 1…",
+   "resumen": "",
    "fecha": "2026-11-11T17:00:00.000Z",
    "imagen": "https://wwflac.awsassets.panda.org/img/welovecitiesint.webp",
    "credito": "© WWF Colombia",
@@ -118,13 +115,13 @@
    "destacada": false,
    "primeraVez": "2026-11-15T15:48:38.508Z",
    "titulo_en": "Bogotá and Medellín, the Colombian cities participating in We Love Cities",
-   "resumen_en": "Bogotá and Medellín, the Colombian cities participating in We Love Cities WWF's We Love Cities campaign once again provides a platform for citizens to express what they value about their cities and, especially, what changes they would like to see implemented. Vote for your favorite. Wed, 1…",
+   "resumen_en": "",
    "fotoRevisada": true
   },
   {
    "id": "wwf-402192",
    "titulo": "WWF: COP31 debe generar resultados que vayan más allá de la negociación",
-   "resumen": "WWF: COP31 debe generar resultados que vayan más allá de la negociación La Conferencia de las Partes que se realizará en Turquía, debe generar cambios visibles para las personas y mantener el impulso frente a los crecientes impactos del cambio climático. Fri, 06 Nov 2026 00:00…",
+   "resumen": "",
    "fecha": "2026-11-06T17:00:00.000Z",
    "imagen": "https://wwflac.awsassets.panda.org/img/cop31previo.webp",
    "credito": "© WWF Colombia",
@@ -134,13 +131,13 @@
    "destacada": false,
    "primeraVez": "2026-11-15T15:48:38.508Z",
    "titulo_en": "WWF: COP31 must deliver results that go beyond negotiation",
-   "resumen_en": "WWF: COP31 must produce results that go beyond negotiation. The Conference of the Parties to be held in Türkiye must bring about visible changes for people and maintain momentum in the face of the growing impacts of climate change. Fri, Nov 6, 2026 00:00…",
+   "resumen_en": "",
    "fotoRevisada": true
   },
   {
    "id": "wwf-401950",
    "titulo": "COP17: WWF llama a convertir los compromisos globales de biodiversidad en acciones concretas",
-   "resumen": "COP17: WWF llama a convertir los compromisos globales de biodiversidad en acciones concretas En Armenia, inicia la COP17 de biodiversidad en la que Colombia entregará la presidencia con varios avances. Promover acciones urgentes para acelerar la recuperación de la biodiversida…",
+   "resumen": "",
    "fecha": null,
    "imagen": "https://wwflac.awsassets.panda.org/img/cop17armeniaplenaria.webp",
    "credito": "© WWF Colombia",
@@ -150,13 +147,13 @@
    "destacada": false,
    "primeraVez": "2026-11-05T00:15:56.829Z",
    "titulo_en": "COP17: WWF calls for turning global biodiversity commitments into concrete actions",
-   "resumen_en": "COP17: WWF calls for turning global biodiversity commitments into concrete actions COP17 on biodiversity is beginning in Armenia, where Colombia will hand over the presidency with several achievements under its belt. Promote urgent actions to accelerate the recovery of biodiversity…",
+   "resumen_en": "",
    "fotoRevisada": true
   },
   {
    "id": "wwf-398690",
    "titulo": "Sostenibilidad en Nariño: mujeres en el centro de la conservación del territorio",
-   "resumen": "Sostenibilidad en Nariño: mujeres en el centro de la conservación del territorio Más de 9.000 personas, en Nariño, buscan impulsar soluciones sostenibles que mejoren los medios de vida, restauren paisajes degradados y amplifiquen la voz de las mujeres en la toma de decisiones.…",
+   "resumen": "",
    "fecha": null,
    "imagen": "https://wwflac.awsassets.panda.org/img/22_1_762694.jpg",
    "credito": "© WWF Colombia",
@@ -166,13 +163,13 @@
    "destacada": false,
    "primeraVez": "2026-11-05T00:15:56.829Z",
    "titulo_en": "Sustainability in Nariño: women at the center of the conservation of the territory",
-   "resumen_en": "Sustainability in Nariño: Women at the Heart of Land Conservation More than 9,000 people in Nariño are seeking to promote sustainable solutions that improve livelihoods, restore degraded landscapes, and amplify women's voices in decision-making.…",
+   "resumen_en": "",
    "fotoRevisada": true
   },
   {
    "id": "wwf-397850",
    "titulo": "Las 40 recetas de las comunidades de Nariño que tú puedes hacer en casa",
-   "resumen": "Las 40 recetas de las comunidades de Nariño que tú puedes hacer en casa El recetario 'Cocina viva de La Cocha' nació en el territorio y fue escrito por sus cocineras y cocineros. Esta obra recoge sabores, historias y prácticas que cuidan la salud, la cultura y la naturale Thu,…",
+   "resumen": "",
    "fecha": null,
    "imagen": "https://wwflac.awsassets.panda.org/img/recetas-de-narin-o.webp",
    "credito": "© WWF Colombia",
@@ -182,13 +179,13 @@
    "destacada": false,
    "primeraVez": "2026-11-05T00:15:56.829Z",
    "titulo_en": "The 40 recipes from the communities of Nariño that you can make at home",
-   "resumen_en": "The 40 recipes from the communities of Nariño that you can make at home The cookbook 'Cocina viva de La Cocha' originated in the region and was written by its cooks. This work brings together flavors, stories, and practices that care for health, culture, and nature. Thu,…",
+   "resumen_en": "",
    "fotoRevisada": true
   },
   {
    "id": "wwf-401718",
    "titulo": "Amazonía y Caribe, las regiones colombianas ganadoras en Sabiduría Salvaje 2026",
-   "resumen": "Amazonía y Caribe, las regiones colombianas ganadoras en Sabiduría Salvaje 2026 Johan Jojoa, de Amazonía, y Carlos Guerrero, del Caribe, ganaron la gran final nacional de Sabiduría Salvaje que se realizó en la primera Semana del Clima de Medellín. Wed, 30 Sep 2026 00:00:00 +0000",
+   "resumen": "",
    "fecha": null,
    "imagen": "https://wwflac.awsassets.panda.org/img/sabiduriasalvajefinal2026i.webp",
    "credito": "© WWF Colombia",
@@ -198,13 +195,13 @@
    "destacada": true,
    "primeraVez": "2026-11-05T00:15:56.829Z",
    "titulo_en": "Meet the young people who know the most about biodiversity in Colombia",
-   "resumen_en": "The Amazon and the Caribbean, the winning Colombian regions in Wild Wisdom 2026 Johan Jojoa, from the Amazon, and Carlos Guerrero, from the Caribbean, won the national grand final of Wild Wisdom, which was held during Medellín's first Climate Week. Wed, Sep 30, 2026 00:00:00 +0000",
+   "resumen_en": "",
    "fotoRevisada": true
   },
   {
    "id": "wwf-401711",
    "titulo": "PNN El Tuparro: 46 años de un gigante de la esperanza en la Orinoquia colombiana",
-   "resumen": "PNN El Tuparro: 46 años de un gigante de la esperanza en la Orinoquia colombiana El primer parque nacional natural de la Orinoquia protege un patrimonio de diversidad biológica y cultural, en la actualidad proyecta un futuro de ecoturismo comunitario y ciencia ciudadana. Tue, …",
+   "resumen": "",
    "fecha": null,
    "imagen": "https://wwflac.awsassets.panda.org/img/eltuparrouno.webp",
    "credito": "© WWF Colombia",
@@ -214,13 +211,13 @@
    "destacada": false,
    "primeraVez": "2026-11-05T00:15:56.829Z",
    "titulo_en": "PNN El Tuparro: 46 years of a giant of hope in the Colombian Orinoquia",
-   "resumen_en": "El Tuparro National Natural Park: 46 Years of a Giant of Hope in Colombia's Orinoquía Region The first national natural park in the Orinoquía region protects a heritage of biological and cultural diversity. Today, it envisions a future of community-based ecotourism and citizen science. Tue, …",
+   "resumen_en": "",
    "fotoRevisada": true
   },
   {
    "id": "wwf-401652",
    "titulo": "Conectar, aprender, cocrear y hacer accesible la ciencia: camino al intercambio de conocimiento",
-   "resumen": "Conectar, aprender, cocrear y hacer accesible la ciencia: camino al intercambio de conocimiento La Plataforma de Gestión del Conocimiento en Restauración del Paisaje Forestal (RPF) para América del Sur, liderada por UICN, busca que el conocimiento circule libremente para poten…",
+   "resumen": "",
    "fecha": null,
    "imagen": "https://wwflac.awsassets.panda.org/img/plataforma-uicn.webp",
    "credito": "© WWF Colombia",
@@ -230,13 +227,13 @@
    "destacada": false,
    "primeraVez": "2026-11-05T00:15:56.829Z",
    "titulo_en": "Connecting, learning, co-creating and making science accessible: the path to knowledge sharing",
-   "resumen_en": "Connecting, learning, co-creating, and making science accessible: the path to knowledge sharing The Forest Landscape Restoration (FLR) Knowledge Management Platform for South America, led by IUCN, seeks to ensure that knowledge circulates freely to empower…",
+   "resumen_en": "",
    "fotoRevisada": true
   },
   {
    "id": "wwf-401561",
    "titulo": "'Una Colombia biodiversa no puede ser letal para quienes la conservan'",
-   "resumen": "'Una Colombia biodiversa no puede ser letal para quienes la conservan' La protección de quienes defienden la naturaleza debe ser una prioridad nacional, sin embargo y de acuerdo con el informe Global Witness, el país no ha podido garantizar un entorno seguro para el ejer Wed, …",
+   "resumen": "",
    "fecha": null,
    "imagen": "https://wwflac.awsassets.panda.org/img/comunidadesescazu.webp",
    "credito": "© WWF Colombia",
@@ -246,13 +243,13 @@
    "destacada": false,
    "primeraVez": "2026-11-05T00:15:56.829Z",
    "titulo_en": "'A biodiverse Colombia cannot be lethal to those who conserve it'",
-   "resumen_en": "\"A biodiverse Colombia cannot be lethal for those who conserve it.\" The protection of those who defend nature must be a national priority. However, according to the Global Witness report, the country has not been able to guarantee a safe environment for the exercise of...",
+   "resumen_en": "",
    "fotoRevisada": true
   },
   {
    "id": "wwf-401319",
    "titulo": "Los retos ambientales para el Congreso en los próximos cuatro años",
-   "resumen": "Los retos ambientales para el Congreso en los próximos cuatro años Los congresistas heredan una agenda ambiental en marcha, compuesta por leyes recientes que requieren reglamentación, presupuesto, veeduría y equilibrio de poderes para materializarse. Sun, 13 Sep 2026 00:00:00 …",
+   "resumen": "",
    "fecha": null,
    "imagen": "https://wwflac.awsassets.panda.org/img/legislativo2026.webp",
    "credito": "© WWF Colombia",
@@ -262,13 +259,13 @@
    "destacada": false,
    "primeraVez": "2026-11-05T00:15:56.829Z",
    "titulo_en": "Environmental Challenges for Congress in the Next Four Years",
-   "resumen_en": "Environmental challenges for Congress over the next four years Members of Congress inherit an ongoing environmental agenda, consisting of recent laws that require regulation, budgeting, oversight, and a balance of powers to be implemented. Sun, Sep 13, 2026 00:00:00 …",
+   "resumen_en": "",
    "fotoRevisada": true
   },
   {
    "id": "wwf-401530",
    "titulo": "Una Amazonía para conocer: el turismo que nace en las comunidades",
-   "resumen": "Una Amazonía para conocer: el turismo que nace en las comunidades Los viajes no se piensan solamente como una manera de conocer la selva, sino como una oportunidad para compartir la cultura, fortalecer el liderazgo comunitario y cuidar el territorio. Fri, 11 Sep 2026 00:00:00 …",
+   "resumen": "",
    "fecha": null,
    "imagen": "https://wwflac.awsassets.panda.org/img/turismoamazonasi.webp",
    "credito": "© WWF Colombia",
@@ -278,13 +275,13 @@
    "destacada": false,
    "primeraVez": "2026-11-05T00:15:56.829Z",
    "titulo_en": "An Amazon to know: the tourism that is born in the communities",
-   "resumen_en": "An Amazon to discover: Tourism that originates in the communities. Travel is not only seen as a way to explore the rainforest, but also as an opportunity to share culture, strengthen community leadership, and care for the land. Fri, Sep 11, 2026 00:00:00 …",
+   "resumen_en": "",
    "fotoRevisada": true
   },
   {
    "id": "wwf-401433",
    "titulo": "Siguiendo el rastro de los animales que habitan en el bosque",
-   "resumen": "Siguiendo el rastro de los animales que habitan en el bosque En el Caquetá, Putumayo y Guaviare, campesinos e indígenas participan en el monitoreo de aves y mamíferos. Cada avistamiento es una pequeña ventana para descubrir la vida que siempre estuvo allí. Fri, 04 Sep 2026 00:…",
+   "resumen": "",
    "fecha": null,
    "imagen": "https://wwflac.awsassets.panda.org/img/monitoreo-especies-iii.webp",
    "credito": "© WWF Colombia",
@@ -294,7 +291,7 @@
    "destacada": false,
    "primeraVez": "2026-11-05T00:15:56.829Z",
    "titulo_en": "Following the trail of the animals that inhabit the forest",
-   "resumen_en": "Following the trail of the animals that inhabit the forest In Caquetá, Putumayo, and Guaviare, smallholder farmers and indigenous people participate in monitoring birds and mammals. Each sighting is a small window into discovering the life that has always been there. Fri, Sep 4, 2026 00:…",
+   "resumen_en": "",
    "fotoRevisada": true
   },
   {
@@ -413,7 +410,7 @@
   {
    "id": "wwf-402090",
    "titulo": "¿Por qué el buen estado de los suelos es clave para tener alimentos saludables en casa?",
-   "resumen": "¿Por qué el buen estado de los suelos es clave para tener alimentos saludables en casa? Los pueblos indígenas, en el Putumayo, ya aplican varios conocimientos para conservar mejor sus suelos y así, cultivar una comida nutritiva y de calidad que llegue a las mesas de muchas per…",
+   "resumen": "",
    "fecha": "2026-10-29T17:00:00.000Z",
    "imagen": "https://wwflac.awsassets.panda.org/img/cacaodiauno.webp",
    "credito": "© WWF Colombia",
@@ -423,7 +420,7 @@
    "destacada": false,
    "primeraVez": "2026-11-05T00:15:56.829Z",
    "titulo_en": "Why is good soil condition key to having healthy food at home?",
-   "resumen_en": "Why is healthy soil key to having healthy food at home? Indigenous peoples in Putumayo already apply various forms of knowledge to better conserve their soils and thus grow nutritious, high-quality food that reaches the tables of many people…",
+   "resumen_en": "",
    "fotoRevisada": true
   },
   {
@@ -445,7 +442,7 @@
   {
    "id": "wwf-401810",
    "titulo": "Informe Planeta Vivo 2026: datos que nos impulsan a revertir la pérdida de biodiversidad",
-   "resumen": "Informe Planeta Vivo 2026: datos que nos impulsan a revertir la pérdida de biodiversidad En América Latina y el Caribe se registran los mayores descensos en el tamaño promedio de las poblaciones de fauna silvestre monitoreadas. En Colombia, poblaciones de atún rojo del Atlánti…",
+   "resumen": "",
    "fecha": "2026-10-08T17:00:00.000Z",
    "imagen": "https://wwflac.awsassets.panda.org/img/ipv-portada_1.webp",
    "credito": "© WWF Colombia",
@@ -455,13 +452,13 @@
    "destacada": true,
    "primeraVez": "2026-11-05T00:15:56.829Z",
    "titulo_en": "Living Planet Report 2026: data that drives us to reverse biodiversity loss",
-   "resumen_en": "Living Planet Report 2026: Data that drive us to reverse biodiversity loss Latin America and the Caribbean have seen the largest declines in the average size of monitored wildlife populations. In Colombia, populations of Atlantic bluefin tuna…",
+   "resumen_en": "",
    "fotoRevisada": true
   },
   {
    "id": "wwf-401730",
    "titulo": "Climate Week Medellín: firman declaración para proteger áreas naturales urbanas y periurbanas",
-   "resumen": "Climate Week Medellín: firman declaración para proteger áreas naturales urbanas y periurbanas Autoridades de Medellín, Bogotá y Miami, tras la firma, trabajarán para generar evidencia técnica sobre el aporte de áreas protegidas urbanas a la salud, la conectividad y la reducció…",
+   "resumen": "",
    "fecha": "2026-10-01T17:00:00.000Z",
    "imagen": "https://wwflac.awsassets.panda.org/img/declaracionareasi.webp",
    "credito": "© WWF Colombia",
@@ -471,11 +468,81 @@
    "destacada": false,
    "primeraVez": "2026-11-05T00:15:56.829Z",
    "titulo_en": "Climate Week Medellín: declaration signed to protect urban and peri-urban natural areas",
-   "resumen_en": "Climate Week Medellín: Authorities from Medellín, Bogotá, and Miami sign a declaration to protect urban and peri-urban natural areas. Following the signing, they will work to generate technical evidence on the contribution of urban protected areas to health, connectivity, and reduction...",
+   "resumen_en": "",
    "fotoRevisada": true
   }
  ],
  "prensa": [
+  {
+   "id": "prensa-1d34oy2",
+   "titulo": "34 científicos en Sanquianga: el estudio que devela la riqueza marina de Nariño",
+   "resumen": "",
+   "fecha": "2026-12-15T16:21:06.000Z",
+   "imagen": "",
+   "credito": "",
+   "enlace": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMUtWa29zWXpSeGE2UWNXV05XWTQ5amRaY1hJbEJxMEJhWTdvTlBsM1VSckxJcXJtWE5sUnVuTUFjV3U3VzBCSXEzQ3l4TkJ0bW9qbVlfUlhpZmdRTXRMa3NhMzBldTRyQ3ZYTTRxNEtWTUtmSV9iZVQzbFlNX1hqc281dlJHTEEySWRTNHFyTEttemFwaXBjU2pjMVJaMmxQbkVzQ1pNbw?oc=5",
+   "fuente": "Página10",
+   "tipo": "prensa",
+   "destacada": false,
+   "primeraVez": "2026-12-15T20:46:44.781Z",
+   "titulo_en": "34 scientists in Sanquianga: The study that reveals Nariño's marine wealth"
+  },
+  {
+   "id": "prensa-1gh1gij",
+   "titulo": "Colombia proyecta reducir en 68% los residuos plásticos mal gestionados para el año 2040",
+   "resumen": "",
+   "fecha": "2026-12-15T15:56:04.000Z",
+   "imagen": "",
+   "credito": "",
+   "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOUWhRVzdaYVJ5M2ZBWkNtUm9DZXNRcFctRE5zVVMyRjNLbDBxOUE5MHhMM2RZdmwwNTctNG9jLWRNeFR1T2hfcnRvdVhWYW8yMmdrYzFTcHI5VUNERWgtcWg1WVFfb0lneW5wclBsZWZuNzVueUp3VFlxMFdETThEV0I1TUxLbTh3SERmQmwzNlR3SVQ0VnNseWxhSXZzMVQ2d0Fabi0yNUYzV2pGdkE5S1U0blkwejZ2ajUtekhTU0lJLUViei1iMlBvaw?oc=5",
+   "fuente": "IFM Noticias",
+   "tipo": "prensa",
+   "destacada": false,
+   "primeraVez": "2026-12-15T20:46:44.781Z",
+   "titulo_en": "Colombia plans to reduce poorly managed plastic waste by 68% by 2040"
+  },
+  {
+   "id": "prensa-15wp6c6",
+   "titulo": "Expedición científica Pacífico: Bocas de Sanquianga",
+   "resumen": "",
+   "fecha": "2026-12-15T06:20:32.000Z",
+   "imagen": "",
+   "credito": "",
+   "enlace": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVkZBTzJIcHRXS0NkY2o4SDg3azFiQkNTeC1GU01NemliS1dpSHFSeElIVnJlY2oyTHNILW94WnlSVDNOb0NHX01aZlJQREtsZnVMQlFLZ0gxUGZwRUMtTzJFdG1tdmphTmdEb2ZZdDVpSTVZV2Q4YUJrck9PTTBpV01QQkh6ak5UMTZFX2t6b3g3LWIxd21LWjQ4MnJPZ2ZhQlk2S2ljMVJjQQ?oc=5",
+   "fuente": "WWF Colombia",
+   "tipo": "prensa",
+   "destacada": false,
+   "primeraVez": "2026-12-15T20:46:44.781Z",
+   "titulo_en": "Pacific Scientific Expedition: Bocas de Sanquianga"
+  },
+  {
+   "id": "prensa-bho8dd",
+   "titulo": "Edad y crecimiento del mero del Pacifico",
+   "resumen": "",
+   "fecha": "2026-12-15T06:20:32.000Z",
+   "imagen": "",
+   "credito": "",
+   "enlace": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQk9rU3ZNSm81OGM1YjJHREZlbFQza21HcGI5LUNQeVloSk1MbTh1VHhHVWdIZkVrZlIwanJYX1FYRnVXbFgzSFkzckdnMFRoeXp1clp2NE1PcV9vZUcwLUdhWDFSejJnQUFQMllKZzVnWjhIdjhpNmEzaFd5MHlTUUxoUkw2a3MwLUg5U3NjWGdYUlRaNkZxVlNvU1k?oc=5",
+   "fuente": "WWF Colombia",
+   "tipo": "prensa",
+   "destacada": false,
+   "primeraVez": "2026-12-15T20:46:44.781Z",
+   "titulo_en": "Age and growth of the Pacific grouper"
+  },
+  {
+   "id": "prensa-15mx9u3",
+   "titulo": "Tips para vivir una Navidad amigable con el medioambiente",
+   "resumen": "",
+   "fecha": "2026-12-15T05:02:05.000Z",
+   "imagen": "",
+   "credito": "",
+   "enlace": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNY2hObnAwUWdIRThXdEp5aVh1eFdtNzJrbnZnNV9id2FkRW41V1ZmMkZRZXZQaU0xSXFJd3dXWWFJaUxZRmZIX3RMVVYtRVZreDNkd2pOaTFTY1R2Y2wycDJlbzAtZF96TUdTUTBrTjR2U3Z1elE4OXlocFo2aGdVaTVhVnhtZUxvZWgzVTBBcjFlUVlhT19MMWk2aW9yVVBxbnUzODNn?oc=5",
+   "fuente": "ELHERALDO.CO",
+   "tipo": "prensa",
+   "destacada": false,
+   "primeraVez": "2026-12-15T20:46:44.781Z",
+   "titulo_en": "Tips for an eco-friendly Christmas"
+  },
   {
    "id": "prensa-127sf73",
    "titulo": "¿Cómo tener una Navidad sostenible? 5 consejos de WWF",
@@ -769,6 +836,20 @@
    "destacada": false,
    "primeraVez": "2026-12-01T02:57:42.721Z",
    "titulo_en": "The EPM Group will bring together experts to discuss the sustainable future of the regions"
+  },
+  {
+   "id": "prensa-1q8ne7u",
+   "titulo": "Ven a conocer y conservar el humedal del Brazo del Este el domingo 13 de diciembre de 2026, Utrera Sevilla",
+   "resumen": "",
+   "fecha": "2026-11-27T08:00:00.000Z",
+   "imagen": "",
+   "credito": "",
+   "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNVXpuSEZUZVgxd0Y4UFd1Y2VOazk1cXNJS1FZNy1qVl9HeUFyVlBnTzdUeElIZEkycFMwQmk5S1lhbExqRERoVG0yT2xYZEt1UE5BMHF4aEU1Uy1HTnRWR3ZfMEM3T1Y3UG55bThGWXZOeWYzQnFNWWZsbEgzbDR2YjZWYnNHa0hGblR2QlB2Y2tOWUxrLWxXYXZsdFFpM1d2eHVZYTgwN1hKdUM1eXJRTFdpSzlCODB5MUpBT3hWem9WQTczamxj?oc=5",
+   "fuente": "WWF",
+   "tipo": "prensa",
+   "destacada": false,
+   "primeraVez": "2026-12-15T20:46:44.781Z",
+   "titulo_en": "Come and discover and help preserve the Brazo del Este wetland on Sunday, December 13, 2026, in Utrera, Seville"
   },
   {
    "id": "prensa-sh0v1d",
@@ -1482,90 +1563,6 @@
    "destacada": false,
    "primeraVez": "2026-11-18T19:19:03.472Z",
    "titulo_en": "Colombia's environmental paradox: among the best-performing countries in Latin America in terms of environmental performance and among those that lose the most primary forest"
-  },
-  {
-   "id": "prensa-uo5jig",
-   "titulo": "+CTG 2026 pone a la industria creativa frente a sus dicotomías",
-   "resumen": "",
-   "fecha": "2026-10-28T00:56:19.000Z",
-   "imagen": "",
-   "credito": "",
-   "enlace": "https://news.google.com/rss/articles/CBMitwFBVV95cUxORlFEb2tkVlA3VGlaZlF5Yzc0MWZWYi15QVd6VFBkal9acFNmTUpod1RSSlFhQkhVd05BTnZnSVFvUXBvN0oyZmlPODZGU3RFME5JcFhZbFNaMHVodWo3NjVGSjc5U0lBWURBNml1ZktYMGZYVjdMYmlxZDhtTG9OMDVnYmVWblZwbE1Vck9XQl8wbTFfbGFfQnRmdXFkZWJsX3ZhWDYtamlGZHpSYXdWWkdGMngxVmvSAbcBQVVfeXFMTkZRRG9rZFZQN1RpWmZReWM3NDFmVmIteUFXelRQZGpfWnBTZk1KaHdUUkpRYUJIVXdOQU52Z0lRb1FwbzdKMmZpTzg2RlN0RTBOSXBYWWxTWjB1aHVqNzY1Rko3OVNJQVlEQTZpdWZLWDBmWFY3TGJpcWQ4bUxvTjA1Z2JlVm5WcGxNVXJPV0JfMG0xX2xhX0J0ZnVxZGVibF92YVg2LWppRmR6UmF3VlpHRjJ4MVZr?oc=5",
-   "fuente": "Revista PYM",
-   "tipo": "prensa",
-   "destacada": false,
-   "primeraVez": "2026-10-30T01:46:22.345Z",
-   "titulo_en": "+CTG 2026 puts the creative industry in front of its dichotomies"
-  },
-  {
-   "id": "prensa-u42umt",
-   "titulo": "Colombia revoca protección que frenaba nuevos proyectos mineros en la Amazonía",
-   "resumen": "",
-   "fecha": "2026-10-27T07:00:00.000Z",
-   "imagen": "",
-   "credito": "",
-   "enlace": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQRVJpa1NVbF9RVDd0ZjZmM3R1S2pxWmNzMGJaYVAzb2UtRk9FNGVZc09VZVc2U3h6NXJWOWZRMWU5cmM0bGhYYmZ6T2ZCdjZveFNEVDFTM2tJYWdrQXVwNkhMQzZhZWVBWVpYYW9SU2Zfd3ZxSm5ud29WU0tZeHJIeHkzaFpSVi1ES3YwVU5Ic2tQUm9rQU1FNTZtdElJQjB4SFVacTMyX1JBbmFrVWF3S05xMzNCdVVOcHdB?oc=5",
-   "fuente": "ElOriente.com",
-   "tipo": "prensa",
-   "destacada": false,
-   "primeraVez": "2026-10-28T23:27:27.054Z",
-   "titulo_en": "Colombia revokes protection that stopped new mining projects in the Amazon"
-  },
-  {
-   "id": "prensa-28m5np",
-   "titulo": "Bolivia y WWF firman memorándum para impulsar un Programa de Financiamiento Permanente para sus",
-   "resumen": "",
-   "fecha": "2026-10-27T07:00:00.000Z",
-   "imagen": "",
-   "credito": "",
-   "enlace": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOTVZzUWxtRnRweVVES19DR0F6RUszVG5sR0hiZ0tBLUlJR1kyMTI5VV9IU0N3RUtHN1k2T1NxUTZJWG8xOHhsQk9EM193UXZQT0NpcEhtSGdCY0N0Rno4S2NpcVphZ2NxZlBkTVRETlZXV3BxVE1zWkh2aXVWeTBlbG9mY3lsTWpIaEVIcjVwMTJ0N3l4TWVqU2xQa0VCcWQxRVNURmV5NUF5MGJYUl9VZmNvSXk1WVNlVnhwOTZRT212MGcyNWpweDJIaGg4V2xlQ0YzRi0xdTVKNGdOUHc?oc=5",
-   "fuente": "WWF Perú",
-   "tipo": "prensa",
-   "destacada": false,
-   "primeraVez": "2026-11-18T19:19:03.472Z",
-   "titulo_en": "Bolivia and WWF sign a memorandum to promote a Permanent Financing Program for its"
-  },
-  {
-   "id": "prensa-1voz1c7",
-   "titulo": "Bolivia y WWF se unen para recaudar fondos destinados a la conservación de áreas protegidas",
-   "resumen": "",
-   "fecha": "2026-10-27T07:00:00.000Z",
-   "imagen": "",
-   "credito": "",
-   "enlace": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQQzJrUmxoTVJfbjZHeDZYLTAwTXhHNmF2bmRLazQ4R2V1TU0xUmxiNVc3QUhOcTNtX1JqTjAzeUI5alVuemdnZG5xQ2QtYk1vaFpheDY3aW1LWjRkTjAxUGUxUVB2YzZ1dDJnQjRoMmJrNkpQSW9PaFh3TF8yYy0ySWF2N050NTlwUGFjdDlSZlJseGlpYWhjTXhJWUtaek9KSmRYYXo3MWU5ekt0WWJUMUNwdGFmUQ?oc=5",
-   "fuente": "eju.tv",
-   "tipo": "prensa",
-   "destacada": false,
-   "primeraVez": "2026-11-18T19:19:03.472Z",
-   "titulo_en": "Bolivia and WWF join forces to raise funds for the conservation of protected areas"
-  },
-  {
-   "id": "prensa-ws3nu0",
-   "titulo": "Incendios forestales en Colombia: restaurar los ecosistemas va más allá de sembrar árboles",
-   "resumen": "",
-   "fecha": "2026-10-26T18:12:43.000Z",
-   "imagen": "https://www.bing.com/th?id=ONUT.XVtzBxTRrTqTDRXMM22hNw&pid=News",
-   "credito": "© NTN24",
-   "enlace": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNNkViV2ZCMHlLY2ZUY0h5YVN1TTRUM285T211Nno1LUNKaUg2bFZ5czJPUmg4Z0RFZ3F1RnRzbHcyaFZZNHA5Tl9IMVNqSG9mTjlwUU13NmVoNkRKMnFqVmI4dGxfN3c4cG83UVl0TnE5TUV3NEhEN0ZFVklsbmV5UjQwTWVrczdFbFlaR2dQTmQzTUMwRDQ5SlJqeWxOU19SbTVRMjg3OVo1QVAxTmtLcmxOTFppZ2hIbHRObXp4eDE3ZFM1Vlc5NlZKd2cyR2l4Rk9sctIB1AFBVV95cUxNNkViV2ZCMHlLY2ZUY0h5YVN1TTRUM285T211Nno1LUNKaUg2bFZ5czJPUmg4Z0RFZ3F1RnRzbHcyaFZZNHA5Tl9IMVNqSG9mTjlwUU13NmVoNkRKMnFqVmI4dGxfN3c4cG83UVl0TnE5TUV3NEhEN0ZFVklsbmV5UjQwTWVrczdFbFlaR2dQTmQzTUMwRDQ5SlJqeWxOU19SbTVRMjg3OVo1QVAxTmtLcmxOTFppZ2hIbHRObXp4eDE3ZFM1Vlc5NlZKd2cyR2l4Rk9scg?oc=5",
-   "fuente": "NTN24",
-   "tipo": "prensa",
-   "destacada": false,
-   "primeraVez": "2026-10-26T20:41:40.602Z",
-   "titulo_en": "Colombia Wildfires: Restoring Ecosystems Goes Beyond Planting Trees"
-  },
-  {
-   "id": "prensa-138n5fp",
-   "titulo": "Colombia albergará cumbre internacional sobre transición energética",
-   "resumen": "",
-   "fecha": "2026-10-26T13:13:42.000Z",
-   "imagen": "",
-   "credito": "",
-   "enlace": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNRHN5Ykt3TGkwTm5kdnFpTmRFdjhKU3pUQlNmQUUxN3VCd0ZWeUVtN0l5OVhQOWZ2cV9RYzlTRUNKdXFrYkwtb2loWmhJMzFka285LVEwQ29hN1UzTEFOVm16T2RseGRkeVdUZnNUVlNrSmZmaXA4SjVGaFlNRGJuRFpxMzNUaUJxVVNUam9iaWtrU1Y2czlkUE8yaHRqOGJ1TDZFdnhPMm50OVFL?oc=5",
-   "fuente": "Diario del Sur",
-   "tipo": "prensa",
-   "destacada": false,
-   "primeraVez": "2026-10-27T05:27:51.722Z",
-   "titulo_en": "Colombia to host international summit on energy transition"
   }
  ],
  "videos": [
@@ -1657,7 +1654,7 @@
    "fecha": "2026-10-16T17:31:41+00:00",
    "canal": "WWF Colombia",
    "titulo_en": "After being looted, the turtles return to their nests",
-   "resumen_en": "For years, green turtle nests were raided and the hatchlings were left unprotected. But hope has its own form of patience. Communities protected and restored nesting beaches, while"
+   "resumen_en": "For years, green sea turtle nests were raided and the hatchlings were left unprotected. But hope has its own form of patience. Communities protected and restored nesting beaches, while"
   },
   {
    "id": "ax4XzEjgk7w",
