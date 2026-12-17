@@ -1,26 +1,25 @@
 {
- "actualizado": "2026-12-17T01:20:26.955Z",
- "actualizadoBogota": "16 de diciembre de 2026 a las 8:20 p. m.",
+ "actualizado": "2026-12-17T07:39:44.308Z",
+ "actualizadoBogota": "17 de diciembre de 2026 a las 2:39 a. m.",
  "fuentes": {
   "wwfInicio": "error: bloqueado y sin respaldo",
   "wwfNoticias": "error: sitio no disponible en esta corrida",
   "wwfRSS": "error: sitio no disponible en esta corrida",
-  "prensa": 23,
+  "prensa": 22,
   "prensaBing": 12,
-  "prensaAmbiente": 12,
+  "prensaAmbiente": 11,
   "notasAbiertas": 0,
   "fotosPrensa": 10,
   "paginasConFoto": 0,
   "fotosGaleria": 80,
-  "videosCanal": 24,
-  "traducciones": 5,
-  "errorTraduccion": "google: HTTP 429",
+  "videosCanal": 0,
+  "traducciones": 2,
   "rutas": {
    "news.google.com": "directo",
    "www.bing.com": "directo",
-   "www.youtube.com": "directo"
+   "www.youtube.com": "r.jina.ai"
   },
-  "segundos": 30
+  "segundos": 56
  },
  "wwf": [
   {
@@ -489,6 +488,20 @@
    "titulo_en": "Savannas and grasslands: Why is the world turning its attention back to these ecosystems?"
   },
   {
+   "id": "prensa-147jmn1",
+   "titulo": "El monitoreo de biodiversidad para ver y entender mejor a la Amazonía",
+   "resumen": "",
+   "fecha": "2026-12-16T23:44:05.000Z",
+   "imagen": "",
+   "credito": "",
+   "enlace": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQaWJESXpsSnNBaEZUMFpHZzNpODBiMHRHN2c3NFJ1Ty16aG5nYVVaWUdCZTNmM0FRdkpXTm5WTm9nRnZKY0xWRjFMZnVGR3JaSVQ2dXF0eE1qTE16RUNYcjExY21mUGtHZmJ0ZHc5WjlhMkRYZV81cGZ4Q1BWdDhmNndRTHA3YXFLdDlKRm9HalRId2dGbTM1UnppZThmR21hV3hPUS13?oc=5",
+   "fuente": "Panda.org",
+   "tipo": "prensa",
+   "destacada": false,
+   "primeraVez": "2026-12-17T07:39:44.308Z",
+   "titulo_en": "Biodiversity monitoring to better see and understand the Amazon"
+  },
+  {
    "id": "prensa-1v66a41",
    "titulo": "Plan de Manejo del Parque Entrenubes refuerza la conservación de este ecosistema de Bogotá",
    "resumen": "",
@@ -685,17 +698,17 @@
    "titulo_en": "New offensive against plastic pollution"
   },
   {
-   "id": "prensa-1uavm87",
+   "id": "prensa-yqnmy5",
    "titulo": "Trazan hoja de ruta 2040 de Acción de Plásticos en Colombia",
    "resumen": "",
-   "fecha": "2026-12-06T16:00:00.000Z",
+   "fecha": "2026-12-07T08:00:00.000Z",
    "imagen": "https://www.bing.com/th?id=ONUT.OXJ1JmsmPTXIeHwh5pV3ZQ&pid=News",
    "credito": "© El Nuevo Siglo",
-   "enlace": "https://www.elnuevosiglo.com.co/bienestar/trazan-hoja-de-ruta-2040-de-accion-de-plasticos-en-colombia",
+   "enlace": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPOFlmWWthZmlWZ0xsemhJWHg4X2lRY2JUVkRRbmc4MDBZamhINlhXS1ZiRHVvZGp1ZURjY0FjMDVqenBZaWZZaW43ZHdIcTZzVzRqNk9mUHBWTXdSV0pyeGFYSU1kUHRLMUZfMkNORHZMUC1kUWpjdU1PVXNyVlE1eExKUzhsOG9GRGZ0aTdRczB3NTVOanYtYTdCcmlPVHVJZ0o0?oc=5",
    "fuente": "El Nuevo Siglo",
    "tipo": "prensa",
    "destacada": false,
-   "primeraVez": "2026-12-07T21:33:53.854Z",
+   "primeraVez": "2026-12-17T07:39:44.308Z",
    "titulo_en": "They draw up a 2040 roadmap for Plastics Action in Colombia"
   },
   {
@@ -1550,20 +1563,6 @@
    "tipo": "prensa",
    "destacada": false,
    "primeraVez": "2026-11-25T00:02:21.025Z"
-  },
-  {
-   "id": "prensa-1yw9na1",
-   "titulo": "CHV-001-C836 - Realizar estudio de factibilidad para proyecto Bengo Cacao Amazonico II",
-   "resumen": "",
-   "fecha": "2026-10-28T21:07:11.000Z",
-   "imagen": "",
-   "credito": "",
-   "enlace": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOaXFsTlEwZW44RTgxRnM4OUl5Nm5JNVlaNUJjZ3hIdWkyOGZPQzQxaFMzc0FDSnVYcHI1S1J6S0JFOUFTTlBmTU1GZUlsdElaTHAtd0JNc1JsdGNuS0pZa3VpdGl4a2VyaHlQNi1pUnFQekpLMFZfb1JldEF6OHJ6NnQ0d29sVEM5OEhiU2RFMmRRU1V4Smd4MnROQ1hidF9ueU1XbkUxUlpYQUR5VGl5RUln?oc=5",
-   "fuente": "WWF Perú",
-   "tipo": "prensa",
-   "destacada": false,
-   "primeraVez": "2026-10-29T09:42:58.565Z",
-   "titulo_en": "CHV-001-C836 - Conduct feasibility study for Bengo Cacao Amazonico II project"
   }
  ],
  "videos": [
@@ -1660,7 +1659,7 @@
   {
    "id": "GpIZihwW7kE",
    "titulo": "Después de ser saqueadas, las tortugas vuelven a sus nidos",
-   "resumen": "Durante años, los nidos de tortuga verde fueron saqueados y las crías quedaron desprotegidas. Pero la esperanza tiene su propia forma de paciencia. Las comunidades protegieron y restauraron playas de anidación, mientras ",
+   "resumen": "Durante años, los nidos de tortuga verde fueron saqueados y las crías quedaron desprotegidas. Pero la esperanza tiene su propia forma de paciencia. Las comunidades protegieron y restauraron playas de anidación, mientras",
    "fecha": "2026-10-16T17:31:41+00:00",
    "canal": "WWF Colombia",
    "titulo_en": "After being looted, the turtles return to their nests",
@@ -1696,11 +1695,11 @@
   {
    "id": "oOhCht7oSBw",
    "titulo": "¿Por qué está lloviendo tanto y tan fuerte? ⛈️",
-   "resumen": "¿Por qué está lloviendo tanto y tan fuerte en pleno Fenómeno del Niño?🔥⛈️🏜️🌡️ ¿Y qué debemos esperar en lo que resta del año? Nuestro director de Conservación y Gobernanza, Carlos Mauricio Herrera, lo explica.",
+   "resumen": "",
    "fecha": "2026-10-07T23:24:49+00:00",
    "canal": "WWF Colombia",
    "titulo_en": "Why is it raining so much and so hard? ⛈️",
-   "resumen_en": "Why is it raining so much and so heavily in the midst of the El Niño phenomenon?🔥⛈️🏜️🌡️ And what should we expect for the rest of the year? Our Director of Conservation and Governance, Carlos Mauricio Herrera, explains."
+   "resumen_en": ""
   },
   {
    "id": "m1g-T1h5cLs",
@@ -1804,7 +1803,7 @@
   {
    "id": "gyDHODT_jAk",
    "titulo": "A Peace-Building Experience With Nature in the Amazon Forest",
-   "resumen": "The Protected Areas & Peace program is a determined and joint commitment to this recovery of the territory with the help of rural communities and their economic development. Thanks to this process, families have changed ",
+   "resumen": "The Protected Areas & Peace program is a determined and joint commitment to this recovery of the territory with the help of rural communities and their economic development. Thanks to this process, families have changed",
    "fecha": "2024-06-17T11:26:11+00:00",
    "canal": "WWF Colombia",
    "titulo_en": "A Peace-Building Experience With Nature in the Amazon Forest",
@@ -1822,7 +1821,7 @@
   {
    "id": "G8TJL-qlZ0c",
    "titulo": "The Story of Elsy | Before and After Conservation | WWF Colombia",
-   "resumen": "For over 30 years, Elsy Alvear has dedicated herself to bringing a once barren mountain back to life. Her motivation has been to repair the damage caused by extractive activities that she and her family were responsible ",
+   "resumen": "For over 30 years, Elsy Alvear has dedicated herself to bringing a once barren mountain back to life. Her motivation has been to repair the damage caused by extractive activities that she and her family were responsible",
    "fecha": "2023-10-12T19:52:57+00:00",
    "canal": "WWF Colombia",
    "titulo_en": "The Story of Elsy | Before and After Conservation | WWF Colombia",
