@@ -1,6 +1,6 @@
 {
- "actualizado": "2026-12-18T15:54:30.016Z",
- "actualizadoBogota": "18 de diciembre de 2026 a las 10:54 a. m.",
+ "actualizado": "2026-12-18T20:24:37.169Z",
+ "actualizadoBogota": "18 de diciembre de 2026 a las 3:24 p. m.",
  "fuentes": {
   "wwfInicio": "error: bloqueado y sin respaldo",
   "wwfNoticias": "error: sitio no disponible en esta corrida",
@@ -14,12 +14,13 @@
   "fotosGaleria": 80,
   "videosCanal": 24,
   "traducciones": 4,
+  "errorTraduccion": "google: HTTP 429",
   "rutas": {
    "news.google.com": "directo",
    "www.bing.com": "directo",
    "www.youtube.com": "directo"
   },
-  "segundos": 37
+  "segundos": 27
  },
  "wwf": [
   {
@@ -628,20 +629,6 @@
    "titulo_en": "Bogotá presents the new Management Plan for the conservation of the Entrenubes Mountain Ecological District Park"
   },
   {
-   "id": "prensa-1kgjtbz",
-   "titulo": "¿Viaja por carretera este fin de año? Tenga en cuenta a los animales que cruzan las vías",
-   "resumen": "",
-   "fecha": "2026-12-11T00:00:00.000Z",
-   "imagen": "https://www.bing.com/th?id=ONUT.EhWuVHgKCNVzqeLNSdNWwg&pid=News",
-   "credito": "© El Espectador on MSN",
-   "enlace": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOMGVlQTF1QWFUc2UtNUxLT3V2Um9DekxDWkY1QnNPNVRyQnFTYXFOMTFPY2ZxODBqazZBWktkQWVGeWZHdXJkakxZWnY5SkR5bENHVDBYRjdLZWJqeDdkRjlQeFlqUk84OGhtVHRRX28wM1N1bFYzYTBvdVdPU0c4UlVKODVkbDZZNEppVXNFa0ljTTYtemZxTVlYY0hiUU5Jd2NqWkxoRTRLMFZZVl9sTzVPMjV3TlNOY01vYkE1Sm91TVNCLTJ5QmRR0gHeAUFVX3lxTE5aNnZCOE81cmozU0FyeHZ5UFBVUkozRnZnejZuTFo0SUN5NnRnaVRBa2dkUDlsSHR5aFZEU0NNRE5QQ284ajc4Qk1TcFJJN3k3WGdmVmJFTXNxaV8xWExRUFUzVHhHN2F6TW4wWUxNM0xIeGhnYXF2aG5nOGMxczRWejJwQzA2THVJRW1TQlprMmVZM1BpTC1yclpjMHFGS0FCYTNsMzBWWTR5Zl9yXzF6R3k1TW5DRUlmSWgwX0hKV09zaGRhZWNyRF9YVlJCcnc1OGdGWkRLVnpOMjRjQQ?oc=5",
-   "fuente": "El Espectador",
-   "tipo": "prensa",
-   "destacada": false,
-   "primeraVez": "2026-12-11T01:52:45.237Z",
-   "titulo_en": "Are you traveling by road this holiday season? Be aware of animals crossing the road"
-  },
-  {
    "id": "prensa-i48hiu",
    "titulo": "Colombia presenta hoja de ruta para reducir los residuos mal gestionados y elevar el reciclaje del 13% al 59%",
    "resumen": "",
@@ -654,6 +641,20 @@
    "destacada": false,
    "primeraVez": "2026-12-11T01:52:45.237Z",
    "titulo_en": "Colombia presents roadmap to reduce poorly managed waste and increase recycling from 13% to 59%"
+  },
+  {
+   "id": "prensa-1kgjtbz",
+   "titulo": "¿Viaja por carretera este fin de año? Tenga en cuenta a los animales que cruzan las vías",
+   "resumen": "",
+   "fecha": "2026-12-10T08:00:00.000Z",
+   "imagen": "https://www.bing.com/th?id=ONUT.EhWuVHgKCNVzqeLNSdNWwg&pid=News",
+   "credito": "© El Espectador on MSN",
+   "enlace": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOMGVlQTF1QWFUc2UtNUxLT3V2Um9DekxDWkY1QnNPNVRyQnFTYXFOMTFPY2ZxODBqazZBWktkQWVGeWZHdXJkakxZWnY5SkR5bENHVDBYRjdLZWJqeDdkRjlQeFlqUk84OGhtVHRRX28wM1N1bFYzYTBvdVdPU0c4UlVKODVkbDZZNEppVXNFa0ljTTYtemZxTVlYY0hiUU5Jd2NqWkxoRTRLMFZZVl9sTzVPMjV3TlNOY01vYkE1Sm91TVNCLTJ5QmRR0gHeAUFVX3lxTE5aNnZCOE81cmozU0FyeHZ5UFBVUkozRnZnejZuTFo0SUN5NnRnaVRBa2dkUDlsSHR5aFZEU0NNRE5QQ284ajc4Qk1TcFJJN3k3WGdmVmJFTXNxaV8xWExRUFUzVHhHN2F6TW4wWUxNM0xIeGhnYXF2aG5nOGMxczRWejJwQzA2THVJRW1TQlprMmVZM1BpTC1yclpjMHFGS0FCYTNsMzBWWTR5Zl9yXzF6R3k1TW5DRUlmSWgwX0hKV09zaGRhZWNyRF9YVlJCcnc1OGdGWkRLVnpOMjRjQQ?oc=5",
+   "fuente": "El Espectador",
+   "tipo": "prensa",
+   "destacada": false,
+   "primeraVez": "2026-12-11T01:52:45.237Z",
+   "titulo_en": "Are you traveling by road this holiday season? Be aware of animals crossing the road"
   },
   {
    "id": "prensa-1p44nhf",
@@ -1663,7 +1664,7 @@
    "fecha": "2026-10-16T17:31:41+00:00",
    "canal": "WWF Colombia",
    "titulo_en": "After being looted, the turtles return to their nests",
-   "resumen_en": "For years, green turtle nests were raided and hatchlings were left unprotected. But hope has its own form of patience. Communities protected and restored nesting beaches, while"
+   "resumen_en": "For years, green turtle nests were raided and the hatchlings were left unprotected. But hope has its own form of patience. Communities protected and restored nesting beaches, while"
   },
   {
    "id": "ax4XzEjgk7w",
@@ -1699,7 +1700,7 @@
    "fecha": "2026-10-07T23:24:49+00:00",
    "canal": "WWF Colombia",
    "titulo_en": "Why is it raining so much and so hard? ⛈️",
-   "resumen_en": "Why is it raining so much and so hard in the middle of the El Niño Phenomenon?🔥⛈️🏜️🌡️ And what should we expect for the rest of the year? Our Director of Conservation and Governance, Carlos Mauricio Herrera, explains it."
+   "resumen_en": "Why is it raining so much and so heavily in the midst of the El Niño phenomenon?🔥⛈️🏜️🌡️ And what should we expect for the rest of the year? Our Director of Conservation and Governance, Carlos Mauricio Herrera, explains."
   },
   {
    "id": "m1g-T1h5cLs",
@@ -1807,7 +1808,7 @@
    "fecha": "2024-06-17T11:26:11+00:00",
    "canal": "WWF Colombia",
    "titulo_en": "A Peace-Building Experience With Nature in the Amazon Forest",
-   "resumen_en": "The Protected Areas & Peace program is a determined and joint commitment to this recovery of the territory with the help of rural communities and their economic development. Thanks to this process, families have changed"
+   "resumen_en": "The Protected Areas & Peace program is a determined and joint commitment to this recovery of the territory with the help of rural communities and their economic development. Thanks to this process, families have changed."
   },
   {
    "id": "Y_fdynBIm2k",
@@ -1825,7 +1826,7 @@
    "fecha": "2023-10-12T19:52:57+00:00",
    "canal": "WWF Colombia",
    "titulo_en": "The Story of Elsy | Before and After Conservation | WWF Colombia",
-   "resumen_en": "For over 30 years, Elsy Alvear has dedicated herself to bringing eleven barren mountains back to life. Her motivation has been to repair the damage caused by extractive activities that she and her family were responsible for"
+   "resumen_en": "For over 30 years, Elsy Alvear has dedicated herself to bringing a once-barren mountain back to life. Her motivation has been to repair the damage caused by extractive activities for which she and her family were responsible."
   },
   {
    "id": "hKe4LPgTUww",
