@@ -1,6 +1,6 @@
 {
- "actualizado": "2026-12-19T15:43:54.708Z",
- "actualizadoBogota": "19 de diciembre de 2026 a las 10:43 a. m.",
+ "actualizado": "2026-12-19T19:37:34.316Z",
+ "actualizadoBogota": "19 de diciembre de 2026 a las 2:37 p. m.",
  "fuentes": {
   "wwfInicio": "error: bloqueado y sin respaldo",
   "wwfNoticias": "error: sitio no disponible en esta corrida",
@@ -13,14 +13,14 @@
   "paginasConFoto": 0,
   "fotosGaleria": 80,
   "videosCanal": 24,
-  "traducciones": 5,
+  "traducciones": 6,
   "errorTraduccion": "google: HTTP 429",
   "rutas": {
    "news.google.com": "directo",
    "www.bing.com": "directo",
    "www.youtube.com": "directo"
   },
-  "segundos": 33
+  "segundos": 43
  },
  "wwf": [
   {
@@ -474,6 +474,20 @@
   }
  ],
  "prensa": [
+  {
+   "id": "prensa-fwr2xy",
+   "titulo": "No gaste en papel para los regalos de Navidad: estos centros comerciales de Bogotá los envuelve gratis",
+   "resumen": "",
+   "fecha": "2026-12-19T15:53:37.000Z",
+   "imagen": "",
+   "credito": "",
+   "enlace": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNbDhJT3laLWMxVm9faHdicHRVR1BqdkowUmtQMHYtWFZwd1QydjZhRXhla3YwMVdURHhqQjdDVHlQTjRkMTRjdHN0SWRfbnNVNjhGdHp6WDNaOHVTcVlYOTQyVWxvbm9IeXBzMXFEbnlqLTlNUC12TGlqQlp0RWEzMndBTlcxM0hETGdzMDRlLUU1bk0wQ1VaVlo5NWtaNlFVVmFsRFhBcGdiYm5VQXgwTmZNNTI1SW1PWFYtVGwzTndud3J2elpUOElucGlXUjYzSXlNOEFVNTdKSTg3aUxhVnNtdkNOODhiZWJTNtIB7AFBVV95cUxNbDhJT3laLWMxVm9faHdicHRVR1BqdkowUmtQMHYtWFZwd1QydjZhRXhla3YwMVdURHhqQjdDVHlQTjRkMTRjdHN0SWRfbnNVNjhGdHp6WDNaOHVTcVlYOTQyVWxvbm9IeXBzMXFEbnlqLTlNUC12TGlqQlp0RWEzMndBTlcxM0hETGdzMDRlLUU1bk0wQ1VaVlo5NWtaNlFVVmFsRFhBcGdiYm5VQXgwTmZNNTI1SW1PWFYtVGwzTndud3J2elpUOElucGlXUjYzSXlNOEFVNTdKSTg3aUxhVnNtdkNOODhiZWJTNg?oc=5",
+   "fuente": "Revista Semana",
+   "tipo": "prensa",
+   "destacada": false,
+   "primeraVez": "2026-12-19T19:37:34.316Z",
+   "titulo_en": "Don't spend money on wrapping paper for Christmas gifts: These shopping malls in Bogotá wrap them for free"
+  },
   {
    "id": "prensa-1v66a41",
    "titulo": "Plan de Manejo del Parque Entrenubes refuerza la conservación de este ecosistema de Bogotá",
@@ -1551,23 +1565,18 @@
    "destacada": false,
    "primeraVez": "2026-11-08T13:05:26.995Z",
    "titulo_en": "The marine life corridor linking the planet's poles was presented at COP17"
-  },
-  {
-   "id": "prensa-1gyhf6g",
-   "titulo": "WWF ante el cierre de la COP17: la ambición en biodiversidad debe ir acompañada de acción",
-   "resumen": "",
-   "fecha": "2026-10-30T16:07:00.000Z",
-   "imagen": "",
-   "credito": "",
-   "enlace": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQQk9jZlVkWno5TDRxT2dlTm52a281MDc5ajNIdXdWQURfS083c0lGY3RVdUJSdjBTTWNWRU9yQ2NOekh6TkFHbEFoejM1MmlweGdsa245ZVVWbWZTRVpVV1RkYXNEd09jR01YQjFzV3JDUkE5NF9JNXdhOEg1Mm5jbjNSZndTUHdnbE9HSF8wcDBpWVJwMDJaNmwzYkhOVEdEaHA1TjhLbU91UnJ6QXJiQm1WVzk4bjNfbEZ5aDZXWQ?oc=5",
-   "fuente": "WWF Perú",
-   "tipo": "prensa",
-   "destacada": false,
-   "primeraVez": "2026-11-09T01:52:21.018Z",
-   "titulo_en": "WWF at the close of COP17: ambition in biodiversity must be accompanied by action"
   }
  ],
  "videos": [
+  {
+   "id": "4FBIhiSMN6M",
+   "titulo": "Sumapaz y las 32 áreas protegidas de Bogotá",
+   "resumen": "🌱🌳💧 Gracias a las 32 áreas naturales protegidas tenemos reservas de agua, biodiversidad, y nos podemos adaptar a fenómenos climáticos extremos. ¿Cuántas de ellas conoces? ¡Es el momento de unirte a su conservación! \" ",
+   "fecha": "2026-12-19T18:54:41+00:00",
+   "canal": "WWF Colombia",
+   "titulo_en": "Sumapaz and Bogotá's 32 protected areas",
+   "resumen_en": "🌱🌳💧 Thanks to the 32 protected natural areas, we have water reserves and biodiversity, and we can adapt to extreme weather events. How many of them do you know? It's time to join in their conservation! \""
+  },
   {
    "id": "0NvtEhat3xM",
    "titulo": "¿Por qué está haciendo tanto calor en Bogotá? 🥵 ☀️",
@@ -1665,7 +1674,7 @@
    "fecha": "2026-10-16T17:31:41+00:00",
    "canal": "WWF Colombia",
    "titulo_en": "After being looted, the turtles return to their nests",
-   "resumen_en": "For years, green sea turtle nests were raided and the hatchlings were left unprotected. But hope has its own form of patience. Communities protected and restored nesting beaches, while"
+   "resumen_en": "For years, green turtle nests were raided and the hatchlings were left unprotected. But hope has its own form of patience. Communities protected and restored nesting beaches, while"
   },
   {
    "id": "ax4XzEjgk7w",
@@ -1697,11 +1706,11 @@
   {
    "id": "oOhCht7oSBw",
    "titulo": "¿Por qué está lloviendo tanto y tan fuerte? ⛈️",
-   "resumen": "¿Por qué está lloviendo tanto y tan fuerte en pleno Fenómeno del Niño?🔥⛈️🏜️🌡️ ¿Y qué debemos esperar en lo que resta del año? Nuestro director de Conservación y Gobernanza, Carlos Mauricio Herrera, lo explica.",
+   "resumen": "",
    "fecha": "2026-10-07T23:24:49+00:00",
    "canal": "WWF Colombia",
    "titulo_en": "Why is it raining so much and so hard? ⛈️",
-   "resumen_en": "Why is it raining so much and so heavily in the midst of the El Niño phenomenon?🔥⛈️🏜️🌡️ And what should we expect for the rest of the year? Our Director of Conservation and Governance, Carlos Mauricio Herrera, explains."
+   "resumen_en": ""
   },
   {
    "id": "m1g-T1h5cLs",
@@ -1828,15 +1837,6 @@
    "canal": "WWF Colombia",
    "titulo_en": "The Story of Elsy | Before and After Conservation | WWF Colombia",
    "resumen_en": "For over 30 years, Elsy Alvear has dedicated herself to bringing a once-barren mountain back to life. Her motivation has been to repair the damage caused by extractive activities for which she and her family were responsible."
-  },
-  {
-   "id": "hKe4LPgTUww",
-   "titulo": "The Story of Jenny | Before and After Conservation | WWF Colombia",
-   "resumen": "Jenny Espitia is a resident of the PNN Farallones de Cali with an initiative dedicated to the restoration of native forests, as well as local recognition for her contributions to the preservation of species and ecosystem",
-   "fecha": "2023-10-12T19:41:22+00:00",
-   "canal": "WWF Colombia",
-   "titulo_en": "The Story of Jenny | Before and After Conservation | WWF Colombia",
-   "resumen_en": "Jenny Espitia is a resident of the PNN Farallones de Cali with an initiative dedicated to the restoration of native forests, as well as local recognition for her contributions to the preservation of species and ecosystem"
   }
  ],
  "media": {
