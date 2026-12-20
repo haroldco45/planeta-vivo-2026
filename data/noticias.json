@@ -1,28 +1,27 @@
 {
- "actualizado": "2026-12-20T01:44:23.259Z",
- "actualizadoBogota": "19 de diciembre de 2026 a las 8:44 p. m.",
+ "actualizado": "2026-12-20T07:46:11.240Z",
+ "actualizadoBogota": "20 de diciembre de 2026 a las 2:46 a. m.",
  "fuentes": {
   "fotosInicio": 5,
   "wwfInicio": 3,
   "wwfNoticias": 3,
   "wwfRSS": 20,
   "prensa": 20,
-  "prensaBing": 11,
+  "prensaBing": 12,
   "prensaAmbiente": 10,
-  "notasAbiertas": 1,
+  "notasAbiertas": 0,
   "fotosPrensa": 10,
-  "paginasConFoto": 12,
   "fotosGaleria": 80,
-  "videosCanal": 24,
+  "videosCanal": 0,
   "traducciones": 0,
   "errorTraduccion": "google: HTTP 429",
   "rutas": {
    "www.wwf.org.co": "directo",
    "news.google.com": "directo",
    "www.bing.com": "directo",
-   "www.youtube.com": "directo"
+   "www.youtube.com": "r.jina.ai"
   },
-  "segundos": 17
+  "segundos": 21
  },
  "wwf": [
   {
@@ -30,14 +29,15 @@
    "titulo": "Sabanas y pastizales: ¿por qué el mundo vuelve a poner su mirada en estos ecosistemas?",
    "resumen": "Sabanas y pastizales: ¿por qué el mundo vuelve a poner su mirada en estos ecosistemas? Cubren cerca del 54 % de la superficie terrestre, albergan una enorme biodiversidad y son fundamentales para el agua, la producción de alimentos, el clima y los medios de vida de 2.000 millo…",
    "fecha": "2026-12-16T17:00:00.000Z",
-   "imagen": "https://wwfeu.awsassets.panda.org/img/wwf_logo_750_x_600_741023.jpg",
-   "credito": "© WWF",
+   "imagen": "https://wwflac.awsassets.panda.org/img/sabanasypastizales.webp",
+   "credito": "© WWF Colombia",
    "enlace": "https://www.wwf.org.co/?402830/Ano-Internacional-de-las-sabanas-y-pastizales",
    "fuente": "WWF Colombia",
    "tipo": "wwf",
    "destacada": false,
    "primeraVez": "2026-12-20T01:44:23.259Z",
-   "fotoRevisada": true
+   "fotoRevisada": true,
+   "resumen_en": ""
   },
   {
    "id": "wwf-402653",
@@ -1573,7 +1573,7 @@
   {
    "id": "4FBIhiSMN6M",
    "titulo": "Sumapaz y las 32 áreas protegidas de Bogotá",
-   "resumen": "🌱🌳💧 Gracias a las 32 áreas naturales protegidas tenemos reservas de agua, biodiversidad, y nos podemos adaptar a fenómenos climáticos extremos. ¿Cuántas de ellas conoces? ¡Es el momento de unirte a su conservación! \" ",
+   "resumen": "🌱🌳💧 Gracias a las 32 áreas naturales protegidas tenemos reservas de agua, biodiversidad, y nos podemos adaptar a fenómenos climáticos extremos. ¿Cuántas de ellas conoces? ¡Es el momento de unirte a su conservación! \"",
    "fecha": "2026-12-19T18:54:41+00:00",
    "canal": "WWF Colombia",
    "titulo_en": "Sumapaz and Bogotá's 32 protected areas",
@@ -1672,7 +1672,7 @@
   {
    "id": "GpIZihwW7kE",
    "titulo": "Después de ser saqueadas, las tortugas vuelven a sus nidos",
-   "resumen": "Durante años, los nidos de tortuga verde fueron saqueados y las crías quedaron desprotegidas. Pero la esperanza tiene su propia forma de paciencia. Las comunidades protegieron y restauraron playas de anidación, mientras ",
+   "resumen": "Durante años, los nidos de tortuga verde fueron saqueados y las crías quedaron desprotegidas. Pero la esperanza tiene su propia forma de paciencia. Las comunidades protegieron y restauraron playas de anidación, mientras",
    "fecha": "2026-10-16T17:31:41+00:00",
    "canal": "WWF Colombia",
    "titulo_en": "After being looted, the turtles return to their nests",
@@ -1816,7 +1816,7 @@
   {
    "id": "gyDHODT_jAk",
    "titulo": "A Peace-Building Experience With Nature in the Amazon Forest",
-   "resumen": "The Protected Areas & Peace program is a determined and joint commitment to this recovery of the territory with the help of rural communities and their economic development. Thanks to this process, families have changed ",
+   "resumen": "The Protected Areas & Peace program is a determined and joint commitment to this recovery of the territory with the help of rural communities and their economic development. Thanks to this process, families have changed",
    "fecha": "2024-06-17T11:26:11+00:00",
    "canal": "WWF Colombia",
    "titulo_en": "A Peace-Building Experience With Nature in the Amazon Forest",
@@ -1834,7 +1834,7 @@
   {
    "id": "G8TJL-qlZ0c",
    "titulo": "The Story of Elsy | Before and After Conservation | WWF Colombia",
-   "resumen": "For over 30 years, Elsy Alvear has dedicated herself to bringing a once barren mountain back to life. Her motivation has been to repair the damage caused by extractive activities that she and her family were responsible ",
+   "resumen": "For over 30 years, Elsy Alvear has dedicated herself to bringing a once barren mountain back to life. Her motivation has been to repair the damage caused by extractive activities that she and her family were responsible",
    "fecha": "2023-10-12T19:52:57+00:00",
    "canal": "WWF Colombia",
    "titulo_en": "The Story of Elsy | Before and After Conservation | WWF Colombia",
