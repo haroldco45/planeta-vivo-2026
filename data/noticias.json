@@ -1,27 +1,28 @@
 {
- "actualizado": "2026-12-22T00:13:41.183Z",
- "actualizadoBogota": "21 de diciembre de 2026 a las 7:13 p. m.",
+ "actualizado": "2026-12-22T06:57:14.840Z",
+ "actualizadoBogota": "22 de diciembre de 2026 a las 1:57 a. m.",
  "fuentes": {
   "fotosInicio": 5,
   "wwfInicio": 3,
   "wwfNoticias": 3,
   "wwfRSS": 20,
   "prensa": 18,
-  "prensaBing": 11,
+  "prensaBing": 12,
   "prensaAmbiente": 9,
-  "notasAbiertas": 1,
+  "notasAbiertas": 0,
   "fotosPrensa": 10,
+  "paginasConFoto": 12,
   "fotosGaleria": 80,
-  "videosCanal": 24,
-  "traducciones": 24,
+  "videosCanal": 0,
+  "traducciones": 20,
   "errorTraduccion": "google: HTTP 429",
   "rutas": {
-   "www.wwf.org.co": "api.allorigins.win",
+   "www.wwf.org.co": "directo",
    "news.google.com": "directo",
    "www.bing.com": "directo",
-   "www.youtube.com": "directo"
+   "www.youtube.com": "r.jina.ai"
   },
-  "segundos": 55
+  "segundos": 73
  },
  "wwf": [
   {
@@ -29,8 +30,8 @@
    "titulo": "Seis noticias que marcaron la agenda ambiental 2026 en Colombia y el mundo",
    "resumen": "Seis noticias que marcaron la agenda ambiental 2026 en Colombia y el mundo Protección de la biodiversidad, restauración de los ecosistemas y acción climática son los principales protagonistas de un año que marca la recta hacia las metas del 2030. Fri, 18 Dec 2026 00:00:00 +0000",
    "fecha": "2026-12-18T17:00:00.000Z",
-   "imagen": "https://wwflac.awsassets.panda.org/img/original/jaguares-de-latinoame-rica.jpg",
-   "credito": "© WWF",
+   "imagen": "https://wwflac.awsassets.panda.org/img/diamundialdelagua--1-_786734.jpg",
+   "credito": "© WWF Colombia",
    "enlace": "https://www.wwf.org.co/?402856/Noticias-ambientales-del-2026-en-Colombia-y-el-mundo",
    "fuente": "WWF Colombia",
    "tipo": "wwf",
@@ -53,7 +54,7 @@
    "destacada": false,
    "primeraVez": "2026-12-20T01:44:23.259Z",
    "fotoRevisada": true,
-   "resumen_en": "Savannas and grasslands: Why is the world turning its attention back to these ecosystems? They cover about 54% of the Earth's surface, are home to enormous biodiversity, and are essential for water, food production, climate, and the livelihoods of 2 billion people…",
+   "resumen_en": "Savannas and grasslands: Why is the world turning its attention back to these ecosystems? They cover about 54% of the Earth's surface, are home to enormous biodiversity, and are essential for water, food production, the climate, and the livelihoods of 2 billion people…",
    "titulo_en": "Savannas and grasslands: Why is the world turning its attention back to these ecosystems?"
   },
   {
@@ -70,7 +71,7 @@
    "primeraVez": "2026-12-15T01:02:28.714Z",
    "fotoRevisada": true,
    "titulo_en": "Colombia presented the program for the conservation of wild cats",
-   "resumen_en": "Colombia presented the program for the conservation of wild cats. By 2050, the aim is to protect the populations of these animals and the landscapes on which they depend. The initiative links conservation with water, biodiversity, ecosystem connectivity, and artistic work …"
+   "resumen_en": "Colombia presented the program for the conservation of wild cats. By 2050, the goal is to protect the populations of these animals and the landscapes on which they depend. The initiative links conservation with water, biodiversity, ecosystem connectivity, and artistic work …"
   },
   {
    "id": "wwf-402571",
@@ -118,7 +119,7 @@
    "primeraVez": "2026-11-25T00:02:21.025Z",
    "fotoRevisada": true,
    "titulo_en": "COP31: Insufficient results to address the climate emergency and phase out fossil fuels",
-   "resumen_en": "COP31: Insufficient results to address the climate emergency and phase out fossil fuels At a pivotal moment for global climate action, COP31 in Antalya, Turkey, did not yield sufficient results to address the climate emergency and keep global warming within the limit..."
+   "resumen_en": "COP31: Insufficient results to address the climate emergency and phase out fossil fuels At a pivotal moment for global climate action, COP31 in Antalya, Turkey, did not deliver sufficient results to address the climate emergency and keep global warming within the limit..."
   },
   {
    "id": "wwf-338910",
@@ -134,7 +135,7 @@
    "primeraVez": "2026-11-25T00:02:21.025Z",
    "fotoRevisada": true,
    "titulo_en": "The orchid, our emblematic flower",
-   "resumen_en": "The orchid, our emblematic flower. There are more than 4,000 species of orchids in Colombia, and over 30% of these species are endemic, meaning they are found only in Colombia, generally in very unique regions and di Fri, Nov 20, 2026 00:00:00 +0000"
+   "resumen_en": "The orchid, our national flower. There are more than 4,000 species of orchids in Colombia, and over 30% of these species are endemic, meaning they are found only in Colombia, generally in very unique regions and Fri, Nov 20, 2026 00:00:00 +0000"
   },
   {
    "id": "wwf-402252",
@@ -149,7 +150,7 @@
    "destacada": false,
    "primeraVez": "2026-11-15T15:48:38.508Z",
    "titulo_en": "Bogotá and Medellín, the Colombian cities participating in We Love Cities",
-   "resumen_en": "Bogotá and Medellín, the Colombian cities participating in We Love Cities WWF's We Love Cities campaign once again provides a platform for citizens to express what they value about their cities and, especially, what changes they would like to promote. Vote for your favorite. Wed, 1…",
+   "resumen_en": "Bogotá and Medellín, the Colombian cities participating in We Love Cities WWF's We Love Cities campaign once again provides a platform for citizens to express what they value about their cities and, especially, what changes they would like to see implemented. Vote for your favorite. Wed, 1…",
    "fotoRevisada": true
   },
   {
@@ -197,7 +198,7 @@
    "destacada": false,
    "primeraVez": "2026-11-05T00:15:56.829Z",
    "titulo_en": "Sustainability in Nariño: women at the center of the conservation of the territory",
-   "resumen_en": "Sustainability in Nariño: Women at the Heart of Land Conservation More than 9,000 people in Nariño are seeking to promote sustainable solutions that improve livelihoods, restore degraded landscapes, and amplify women's voices in decision-making.…",
+   "resumen_en": "Sustainability in Nariño: Women at the Center of Territorial Conservation More than 9,000 people in Nariño are seeking to promote sustainable solutions that improve livelihoods, restore degraded landscapes, and amplify women's voices in decision-making.…",
    "fotoRevisada": true
   },
   {
@@ -213,7 +214,7 @@
    "destacada": false,
    "primeraVez": "2026-11-05T00:15:56.829Z",
    "titulo_en": "The 40 recipes from the communities of Nariño that you can make at home",
-   "resumen_en": "The 40 recipes from the communities of Nariño that you can make at home The cookbook 'Cocina viva de La Cocha' (The Living Cuisine of La Cocha) originated in the region and was written by its cooks. This work brings together flavors, stories, and practices that care for health, culture, and nature. Thu,…",
+   "resumen_en": "The 40 recipes from the communities of Nariño that you can make at home The cookbook \"Cocina viva de La Cocha\" (The Living Cuisine of La Cocha) originated in the region and was written by its cooks. This work brings together flavors, stories, and practices that care for health, culture, and nature. Thu,…",
    "fotoRevisada": true
   },
   {
@@ -261,7 +262,7 @@
    "destacada": false,
    "primeraVez": "2026-11-05T00:15:56.829Z",
    "titulo_en": "Connecting, learning, co-creating and making science accessible: the path to knowledge sharing",
-   "resumen_en": "Connect, learn, co-create, and make science accessible: the path to knowledge sharing The Knowledge Management Platform for Forest Landscape Restoration (FLR) in South America, led by IUCN, seeks to ensure that knowledge circulates freely to empower…",
+   "resumen_en": "Connecting, learning, co-creating, and making science accessible: the path to knowledge sharing The Forest Landscape Restoration (FLR) Knowledge Management Platform for South America, led by IUCN, seeks to ensure that knowledge circulates freely to empower…",
    "fotoRevisada": true
   },
   {
@@ -277,7 +278,7 @@
    "destacada": false,
    "primeraVez": "2026-11-05T00:15:56.829Z",
    "titulo_en": "'A biodiverse Colombia cannot be lethal to those who conserve it'",
-   "resumen_en": "\"A biodiverse Colombia cannot be lethal for those who conserve it.\" The protection of those who defend nature must be a national priority. However, according to the Global Witness report, the country has not been able to guarantee a safe environment for the exercise of...",
+   "resumen_en": "'A biodiverse Colombia cannot be lethal for those who conserve it.' The protection of those who defend nature must be a national priority. However, according to the Global Witness report, the country has not been able to guarantee a safe environment for the exercise of...",
    "fotoRevisada": true
   },
   {
@@ -293,7 +294,7 @@
    "destacada": false,
    "primeraVez": "2026-11-05T00:15:56.829Z",
    "titulo_en": "Environmental Challenges for Congress in the Next Four Years",
-   "resumen_en": "Environmental challenges for Congress over the next four years Members of Congress inherit an ongoing environmental agenda, consisting of recent laws that require regulation, budgeting, oversight, and a balance of powers to be implemented. Sun, Sep 13, 2026 00:00:00 …",
+   "resumen_en": "Environmental challenges for Congress over the next four years Congress members inherit an ongoing environmental agenda, consisting of recent laws that require regulation, budgeting, oversight, and a balance of powers to be implemented. Sun, Sep 13, 2026 00:00:00 …",
    "fotoRevisada": true
   },
   {
@@ -454,7 +455,7 @@
    "destacada": false,
    "primeraVez": "2026-11-05T00:15:56.829Z",
    "titulo_en": "Why is good soil condition key to having healthy food at home?",
-   "resumen_en": "Why is healthy soil key to having healthy food at home? Indigenous peoples in Putumayo already apply various forms of knowledge to better conserve their soils and thus grow nutritious, high-quality food that reaches the tables of many people…",
+   "resumen_en": "Why is healthy soil key to having healthy food at home? Indigenous peoples in Putumayo already apply various forms of knowledge to better conserve their soils and thus grow nutritious, high-quality food that reaches the tables of many peo…",
    "fotoRevisada": true
   },
   {
@@ -502,11 +503,25 @@
    "destacada": false,
    "primeraVez": "2026-11-05T00:15:56.829Z",
    "titulo_en": "Climate Week Medellín: declaration signed to protect urban and peri-urban natural areas",
-   "resumen_en": "Climate Week Medellín: Authorities from Medellín, Bogotá, and Miami sign a declaration to protect urban and peri-urban natural areas. Following the signing, they will work to generate technical evidence on the contribution of urban protected areas to health, connectivity, and reduction...",
+   "resumen_en": "Climate Week Medellín: Authorities from Medellín, Bogotá, and Miami sign declaration to protect urban and peri-urban natural areas. Following the signing, they will work to generate technical evidence on the contribution of urban protected areas to health, connectivity, and reduction...",
    "fotoRevisada": true
   }
  ],
  "prensa": [
+  {
+   "id": "prensa-1v66a41",
+   "titulo": "Plan de Manejo del Parque Entrenubes refuerza la conservación de este ecosistema de Bogotá",
+   "resumen": "",
+   "fecha": "2026-12-22T04:57:53.000Z",
+   "imagen": "",
+   "credito": "",
+   "enlace": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOVVdMd3ZZc2F4R1pqcnBEOXJBdWdYazlIVFJwSDlFUVk4cUlhcC00VzJoY2QxTlJNM1BVQkR2RnYzVzJkS0FuV3dtM1RRLTNmOFRYdlB1dEtqaU1MdVJwRFZTdm5ZVTl1VVZrM1hqQ2dubk11YkRrdTEyeF9pN2lTS0ZCLW1FQlNXZ2h2LTVZa2prUHltdXZCb04weDlxOXBQSXVBckxtMFBIZS1aR3A5S2xXR0c?oc=5",
+   "fuente": "Bogota.gov.co",
+   "tipo": "prensa",
+   "destacada": false,
+   "primeraVez": "2026-12-11T17:51:11.855Z",
+   "titulo_en": "The Entrenubes Park Management Plan reinforces the conservation of this ecosystem in Bogotá"
+  },
   {
    "id": "prensa-fwr2xy",
    "titulo": "No gaste en papel para los regalos de Navidad: estos centros comerciales de Bogotá los envuelve gratis",
@@ -520,20 +535,6 @@
    "destacada": false,
    "primeraVez": "2026-12-19T19:37:34.316Z",
    "titulo_en": "Don't spend money on wrapping paper for Christmas gifts: These shopping malls in Bogotá wrap them for free"
-  },
-  {
-   "id": "prensa-1v66a41",
-   "titulo": "Plan de Manejo del Parque Entrenubes refuerza la conservación de este ecosistema de Bogotá",
-   "resumen": "",
-   "fecha": "2026-12-19T11:32:43.000Z",
-   "imagen": "",
-   "credito": "",
-   "enlace": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOVVdMd3ZZc2F4R1pqcnBEOXJBdWdYazlIVFJwSDlFUVk4cUlhcC00VzJoY2QxTlJNM1BVQkR2RnYzVzJkS0FuV3dtM1RRLTNmOFRYdlB1dEtqaU1MdVJwRFZTdm5ZVTl1VVZrM1hqQ2dubk11YkRrdTEyeF9pN2lTS0ZCLW1FQlNXZ2h2LTVZa2prUHltdXZCb04weDlxOXBQSXVBckxtMFBIZS1aR3A5S2xXR0c?oc=5",
-   "fuente": "Bogota.gov.co",
-   "tipo": "prensa",
-   "destacada": false,
-   "primeraVez": "2026-12-11T17:51:11.855Z",
-   "titulo_en": "The Entrenubes Park Management Plan reinforces the conservation of this ecosystem in Bogotá"
   },
   {
    "id": "prensa-147jmn1",
@@ -1599,7 +1600,7 @@
   {
    "id": "4FBIhiSMN6M",
    "titulo": "Sumapaz y las 32 áreas protegidas de Bogotá",
-   "resumen": "🌱🌳💧 Gracias a las 32 áreas naturales protegidas tenemos reservas de agua, biodiversidad, y nos podemos adaptar a fenómenos climáticos extremos. ¿Cuántas de ellas conoces? ¡Es el momento de unirte a su conservación! \" ",
+   "resumen": "🌱🌳💧 Gracias a las 32 áreas naturales protegidas tenemos reservas de agua, biodiversidad, y nos podemos adaptar a fenómenos climáticos extremos. ¿Cuántas de ellas conoces? ¡Es el momento de unirte a su conservación! \"",
    "fecha": "2026-12-19T18:54:41+00:00",
    "canal": "WWF Colombia",
    "titulo_en": "Sumapaz and Bogotá's 32 protected areas",
@@ -1698,7 +1699,7 @@
   {
    "id": "GpIZihwW7kE",
    "titulo": "Después de ser saqueadas, las tortugas vuelven a sus nidos",
-   "resumen": "Durante años, los nidos de tortuga verde fueron saqueados y las crías quedaron desprotegidas. Pero la esperanza tiene su propia forma de paciencia. Las comunidades protegieron y restauraron playas de anidación, mientras ",
+   "resumen": "Durante años, los nidos de tortuga verde fueron saqueados y las crías quedaron desprotegidas. Pero la esperanza tiene su propia forma de paciencia. Las comunidades protegieron y restauraron playas de anidación, mientras",
    "fecha": "2026-10-16T17:31:41+00:00",
    "canal": "WWF Colombia",
    "titulo_en": "After being looted, the turtles return to their nests",
@@ -1842,7 +1843,7 @@
   {
    "id": "gyDHODT_jAk",
    "titulo": "A Peace-Building Experience With Nature in the Amazon Forest",
-   "resumen": "The Protected Areas & Peace program is a determined and joint commitment to this recovery of the territory with the help of rural communities and their economic development. Thanks to this process, families have changed ",
+   "resumen": "The Protected Areas & Peace program is a determined and joint commitment to this recovery of the territory with the help of rural communities and their economic development. Thanks to this process, families have changed",
    "fecha": "2024-06-17T11:26:11+00:00",
    "canal": "WWF Colombia",
    "titulo_en": "A Peace-Building Experience With Nature in the Amazon Forest",
@@ -2958,30 +2959,6 @@
     "pagina": "https://www.wwf.org.co/"
    },
    {
-    "img": "https://wwflac.awsassets.panda.org/img/original/retos-ambientales-biodiversidad.png",
-    "credito": "© WWF",
-    "alt": "",
-    "pagina": "https://www.wwf.org.co/?402856/Noticias-ambientales-del-2026-en-Colombia-y-el-mundo"
-   },
-   {
-    "img": "https://wwflac.awsassets.panda.org/img/original/portada-informe-planeta-vivo-2026.png",
-    "credito": "© WWF",
-    "alt": "",
-    "pagina": "https://www.wwf.org.co/?402856/Noticias-ambientales-del-2026-en-Colombia-y-el-mundo"
-   },
-   {
-    "img": "https://wwflac.awsassets.panda.org/img/original/tortugaverde.png",
-    "credito": "© WWF",
-    "alt": "",
-    "pagina": "https://www.wwf.org.co/?402856/Noticias-ambientales-del-2026-en-Colombia-y-el-mundo"
-   },
-   {
-    "img": "https://wwflac.awsassets.panda.org/img/original/cop31solutions.png",
-    "credito": "© WWF",
-    "alt": "",
-    "pagina": "https://www.wwf.org.co/?402856/Noticias-ambientales-del-2026-en-Colombia-y-el-mundo"
-   },
-   {
     "img": "https://www.wwf.org.co/./images/Header/world-map.png",
     "credito": "© WWF",
     "alt": "Global Office Map",
@@ -3396,6 +3373,30 @@
     "pagina": "https://www.wwf.org.co/que_hacemos/comunidades_/"
    },
    {
+    "img": "https://wwflac.awsassets.panda.org/img/original/retos-ambientales-biodiversidad.png",
+    "credito": "© WWF",
+    "alt": "",
+    "pagina": "https://www.wwf.org.co/?402856/Noticias-ambientales-del-2026-en-Colombia-y-el-mundo"
+   },
+   {
+    "img": "https://wwflac.awsassets.panda.org/img/original/portada-informe-planeta-vivo-2026.png",
+    "credito": "© WWF",
+    "alt": "",
+    "pagina": "https://www.wwf.org.co/?402856/Noticias-ambientales-del-2026-en-Colombia-y-el-mundo"
+   },
+   {
+    "img": "https://wwflac.awsassets.panda.org/img/original/tortugaverde.png",
+    "credito": "© WWF",
+    "alt": "",
+    "pagina": "https://www.wwf.org.co/?402856/Noticias-ambientales-del-2026-en-Colombia-y-el-mundo"
+   },
+   {
+    "img": "https://wwflac.awsassets.panda.org/img/original/cop31solutions.png",
+    "credito": "© WWF",
+    "alt": "",
+    "pagina": "https://www.wwf.org.co/?402856/Noticias-ambientales-del-2026-en-Colombia-y-el-mundo"
+   },
+   {
     "img": "https://wwflac.awsassets.panda.org/img/original/sabanas-pastizales-orinoquia.png",
     "credito": "© WWF",
     "alt": "",
@@ -3408,6 +3409,6 @@
     "pagina": "https://www.wwf.org.co/?402830/Ano-Internacional-de-las-sabanas-y-pastizales"
    }
   ],
-  "actualizado": "2026-12-21T07:48:28.252Z"
+  "actualizado": "2026-12-22T06:57:14.840Z"
  }
 }
