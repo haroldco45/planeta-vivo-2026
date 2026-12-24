@@ -1,6 +1,6 @@
 {
- "actualizado": "2026-12-24T08:30:16.090Z",
- "actualizadoBogota": "24 de diciembre de 2026 a las 3:30 a. m.",
+ "actualizado": "2026-12-24T15:53:46.832Z",
+ "actualizadoBogota": "24 de diciembre de 2026 a las 10:53 a. m.",
  "fuentes": {
   "wwfInicio": "error: bloqueado y sin respaldo",
   "wwfNoticias": "error: sitio no disponible en esta corrida",
@@ -14,13 +14,12 @@
   "fotosGaleria": 80,
   "videosCanal": 24,
   "traducciones": 3,
-  "errorTraduccion": "google: HTTP 429",
   "rutas": {
    "news.google.com": "directo",
    "www.bing.com": "directo",
    "www.youtube.com": "directo"
   },
-  "segundos": 30
+  "segundos": 23
  },
  "wwf": [
   {
@@ -507,20 +506,6 @@
  ],
  "prensa": [
   {
-   "id": "prensa-1v66a41",
-   "titulo": "Plan de Manejo del Parque Entrenubes refuerza la conservación de este ecosistema de Bogotá",
-   "resumen": "",
-   "fecha": "2026-12-22T04:57:53.000Z",
-   "imagen": "",
-   "credito": "",
-   "enlace": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOVVdMd3ZZc2F4R1pqcnBEOXJBdWdYazlIVFJwSDlFUVk4cUlhcC00VzJoY2QxTlJNM1BVQkR2RnYzVzJkS0FuV3dtM1RRLTNmOFRYdlB1dEtqaU1MdVJwRFZTdm5ZVTl1VVZrM1hqQ2dubk11YkRrdTEyeF9pN2lTS0ZCLW1FQlNXZ2h2LTVZa2prUHltdXZCb04weDlxOXBQSXVBckxtMFBIZS1aR3A5S2xXR0c?oc=5",
-   "fuente": "Bogota.gov.co",
-   "tipo": "prensa",
-   "destacada": false,
-   "primeraVez": "2026-12-11T17:51:11.855Z",
-   "titulo_en": "The Entrenubes Park Management Plan reinforces the conservation of this ecosystem in Bogotá"
-  },
-  {
    "id": "prensa-fwr2xy",
    "titulo": "No gaste en papel para los regalos de Navidad: estos centros comerciales de Bogotá los envuelve gratis",
    "resumen": "",
@@ -661,6 +646,20 @@
    "titulo_en": "The Entrenubes Management Plan defines the route for its conservation"
   },
   {
+   "id": "prensa-1v66a41",
+   "titulo": "Plan de Manejo del Parque Entrenubes refuerza la conservación de este ecosistema de Bogotá",
+   "resumen": "",
+   "fecha": "2026-12-11T10:09:13.000Z",
+   "imagen": "",
+   "credito": "",
+   "enlace": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOVVdMd3ZZc2F4R1pqcnBEOXJBdWdYazlIVFJwSDlFUVk4cUlhcC00VzJoY2QxTlJNM1BVQkR2RnYzVzJkS0FuV3dtM1RRLTNmOFRYdlB1dEtqaU1MdVJwRFZTdm5ZVTl1VVZrM1hqQ2dubk11YkRrdTEyeF9pN2lTS0ZCLW1FQlNXZ2h2LTVZa2prUHltdXZCb04weDlxOXBQSXVBckxtMFBIZS1aR3A5S2xXR0c?oc=5",
+   "fuente": "Bogota.gov.co",
+   "tipo": "prensa",
+   "destacada": false,
+   "primeraVez": "2026-12-11T17:51:11.855Z",
+   "titulo_en": "The Entrenubes Park Management Plan reinforces the conservation of this ecosystem in Bogotá"
+  },
+  {
    "id": "prensa-1x34v73",
    "titulo": "Bogotá presenta el nuevo Plan de Manejo para la conservación del Parque Distrital Ecológico de Montaña Entrenubes",
    "resumen": "",
@@ -706,7 +705,7 @@
    "id": "prensa-1p44nhf",
    "titulo": "AMDECRUZ y WWF-Bolivia promueven infraestructura vial compatible con la biodiversidad",
    "resumen": "",
-   "fecha": "2026-12-10T02:57:41.000Z",
+   "fecha": "2026-12-09T08:00:00.000Z",
    "imagen": "https://www.bing.com/th?id=ONUT.KP0gR7_pZQGtmU_lFVGo0w&pid=News",
    "credito": "© La Octava",
    "enlace": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPNjdmWE82YzJuckdscGY3SWhVWHA5UDNTNUlLLVNGeVFpRGhOaGpDeVNtRVE5OC1IdkNVcVUySDdueC04WVhoeFM4c2tsTEJJZEZ5dGxmbFh0cmVSeGduNGhVZ2NDWnVCT18tSXZUcFJYdlFyZi03NlpmTjdqSEFRSExFdld1OVN1ekhMME1RMEdQYU0yamtNczZwX2xMM1o2RlJNNkdTWWNDZEMtRTJvU0t5NGVlMzd6b3NnRg?oc=5",
@@ -1611,7 +1610,7 @@
    "fecha": "2026-12-19T18:54:41+00:00",
    "canal": "WWF Colombia",
    "titulo_en": "Sumapaz and Bogotá's 32 protected areas",
-   "resumen_en": "🌱🌳💧 Thanks to the 32 protected natural areas, we have water reserves and biodiversity, and we can adapt to extreme weather events. How many of them do you know? It's time to join in their conservation! \""
+   "resumen_en": "🌱🌳💧 Thanks to the 32 protected natural areas we have water reserves, biodiversity, and we can adapt to extreme climate phenomena. How many of them do you know? It's time to join its conservation! \""
   },
   {
    "id": "0NvtEhat3xM",
@@ -1710,7 +1709,7 @@
    "fecha": "2026-10-16T17:31:41+00:00",
    "canal": "WWF Colombia",
    "titulo_en": "After being looted, the turtles return to their nests",
-   "resumen_en": "For years, green turtle nests were raided and the hatchlings were left unprotected. But hope has its own form of patience. Communities protected and restored nesting beaches, while"
+   "resumen_en": "For years, green turtle nests were raided and hatchlings were left unprotected. But hope has its own form of patience. Communities protected and restored nesting beaches, while"
   },
   {
    "id": "ax4XzEjgk7w",
@@ -1854,7 +1853,7 @@
    "fecha": "2024-06-17T11:26:11+00:00",
    "canal": "WWF Colombia",
    "titulo_en": "A Peace-Building Experience With Nature in the Amazon Forest",
-   "resumen_en": "The Protected Areas & Peace program is a determined and joint commitment to this recovery of the territory with the help of rural communities and their economic development. Thanks to this process, families have changed."
+   "resumen_en": "The Protected Areas & Peace program is a determined and joint commitment to this recovery of the territory with the help of rural communities and their economic development. Thanks to this process, families have changed"
   }
  ],
  "media": {
