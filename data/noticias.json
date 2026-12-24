@@ -1,25 +1,26 @@
 {
- "actualizado": "2026-12-24T01:44:00.368Z",
- "actualizadoBogota": "23 de diciembre de 2026 a las 8:44 p. m.",
+ "actualizado": "2026-12-24T08:30:16.090Z",
+ "actualizadoBogota": "24 de diciembre de 2026 a las 3:30 a. m.",
  "fuentes": {
   "wwfInicio": "error: bloqueado y sin respaldo",
   "wwfNoticias": "error: sitio no disponible en esta corrida",
   "wwfRSS": "error: sitio no disponible en esta corrida",
   "prensa": 16,
   "prensaBing": 11,
-  "prensaAmbiente": 9,
+  "prensaAmbiente": 8,
   "notasAbiertas": 0,
   "fotosPrensa": 11,
   "paginasConFoto": 0,
   "fotosGaleria": 80,
   "videosCanal": 24,
   "traducciones": 3,
+  "errorTraduccion": "google: HTTP 429",
   "rutas": {
    "news.google.com": "directo",
    "www.bing.com": "directo",
    "www.youtube.com": "directo"
   },
-  "segundos": 37
+  "segundos": 30
  },
  "wwf": [
   {
@@ -873,7 +874,7 @@
    "id": "prensa-uk1m64",
    "titulo": "Patria Milagro busca reducir en 68% los residuos plásticos mal gestionados a 2040 -",
    "resumen": "",
-   "fecha": "2026-12-02T23:34:06.000Z",
+   "fecha": "2026-12-02T08:00:00.000Z",
    "imagen": "",
    "credito": "",
    "enlace": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOSVRZMGliM3JxSHV4Yl9lZExtWHJPa2FtZlN6NVJuRjd5Q2d4UVM0OGpQejhCX3N1TjVQQ3lrd1RYWlFIeFkwOXJ3a1pWdFBVR0Q3Zy1Md1lTbjNqOS11N1VmSGN5RFJPX3FVc2RSUUJBNC0wNW9EeHpsSXU5YmdMaGFXbUE0a1dhQXhrbFFIaF9IY21oS0xtampaQUlyTU01UjNyQ05kMXdRUGR0NnloS3RB?oc=5",
@@ -1610,7 +1611,7 @@
    "fecha": "2026-12-19T18:54:41+00:00",
    "canal": "WWF Colombia",
    "titulo_en": "Sumapaz and Bogotá's 32 protected areas",
-   "resumen_en": "🌱🌳💧 Thanks to the 32 protected natural areas we have water reserves, biodiversity, and we can adapt to extreme climate phenomena. How many of them do you know? It's time to join its conservation! \""
+   "resumen_en": "🌱🌳💧 Thanks to the 32 protected natural areas, we have water reserves and biodiversity, and we can adapt to extreme weather events. How many of them do you know? It's time to join in their conservation! \""
   },
   {
    "id": "0NvtEhat3xM",
@@ -1709,7 +1710,7 @@
    "fecha": "2026-10-16T17:31:41+00:00",
    "canal": "WWF Colombia",
    "titulo_en": "After being looted, the turtles return to their nests",
-   "resumen_en": "For years, green turtle nests were raided and hatchlings were left unprotected. But hope has its own form of patience. Communities protected and restored nesting beaches, while"
+   "resumen_en": "For years, green turtle nests were raided and the hatchlings were left unprotected. But hope has its own form of patience. Communities protected and restored nesting beaches, while"
   },
   {
    "id": "ax4XzEjgk7w",
@@ -1853,7 +1854,7 @@
    "fecha": "2024-06-17T11:26:11+00:00",
    "canal": "WWF Colombia",
    "titulo_en": "A Peace-Building Experience With Nature in the Amazon Forest",
-   "resumen_en": "The Protected Areas & Peace program is a determined and joint commitment to this recovery of the territory with the help of rural communities and their economic development. Thanks to this process, families have changed"
+   "resumen_en": "The Protected Areas & Peace program is a determined and joint commitment to this recovery of the territory with the help of rural communities and their economic development. Thanks to this process, families have changed."
   }
  ],
  "media": {
