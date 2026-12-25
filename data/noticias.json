@@ -1,11 +1,11 @@
 {
- "actualizado": "2026-12-25T01:37:20.720Z",
- "actualizadoBogota": "24 de diciembre de 2026 a las 8:37 p. m.",
+ "actualizado": "2026-12-25T08:45:29.112Z",
+ "actualizadoBogota": "25 de diciembre de 2026 a las 3:45 a. m.",
  "fuentes": {
   "wwfInicio": "error: bloqueado y sin respaldo",
   "wwfNoticias": "error: sitio no disponible en esta corrida",
   "wwfRSS": "error: sitio no disponible en esta corrida",
-  "prensa": 16,
+  "prensa": 15,
   "prensaBing": 11,
   "prensaAmbiente": 8,
   "notasAbiertas": 0,
@@ -633,20 +633,6 @@
    "titulo_en": "How to have a sustainable Christmas? 5 tips from WWF"
   },
   {
-   "id": "prensa-1wg7fd7",
-   "titulo": "Plan de Manejo de Entrenubes define la ruta para conservarlo",
-   "resumen": "",
-   "fecha": "2026-12-11T18:00:00.000Z",
-   "imagen": "",
-   "credito": "",
-   "enlace": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQQnhfRkJZbzNSM1Y3MWRma29pWkd1dDB5LS1TU01ZQjUzLWRIdFNJRkNpS2ZoRlRNbEVOYmlqRURjb1loRVJfZUFjVDRnLUJKVHpnbWRnLXhxQk9vaFZ2WWcyYjVKQVpXZVlXSEhqY3gxNGN5RnIxNFZ1SFZRakxXeUp6MVU0YXg2N2NEYTBoSUFkZw?oc=5",
-   "fuente": "Kienyke",
-   "tipo": "prensa",
-   "destacada": false,
-   "primeraVez": "2026-12-12T09:16:41.415Z",
-   "titulo_en": "The Entrenubes Management Plan defines the route for its conservation"
-  },
-  {
    "id": "prensa-1v66a41",
    "titulo": "Plan de Manejo del Parque Entrenubes refuerza la conservación de este ecosistema de Bogotá",
    "resumen": "",
@@ -659,6 +645,20 @@
    "destacada": false,
    "primeraVez": "2026-12-11T17:51:11.855Z",
    "titulo_en": "The Entrenubes Park Management Plan reinforces the conservation of this ecosystem in Bogotá"
+  },
+  {
+   "id": "prensa-1wg7fd7",
+   "titulo": "Plan de Manejo de Entrenubes define la ruta para conservarlo",
+   "resumen": "",
+   "fecha": "2026-12-11T08:00:00.000Z",
+   "imagen": "",
+   "credito": "",
+   "enlace": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQQnhfRkJZbzNSM1Y3MWRma29pWkd1dDB5LS1TU01ZQjUzLWRIdFNJRkNpS2ZoRlRNbEVOYmlqRURjb1loRVJfZUFjVDRnLUJKVHpnbWRnLXhxQk9vaFZ2WWcyYjVKQVpXZVlXSEhqY3gxNGN5RnIxNFZ1SFZRakxXeUp6MVU0YXg2N2NEYTBoSUFkZw?oc=5",
+   "fuente": "Kienyke",
+   "tipo": "prensa",
+   "destacada": false,
+   "primeraVez": "2026-12-12T09:16:41.415Z",
+   "titulo_en": "The Entrenubes Management Plan defines the route for its conservation"
   },
   {
    "id": "prensa-1x34v73",
