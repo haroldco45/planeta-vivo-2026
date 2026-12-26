@@ -1,25 +1,25 @@
 {
- "actualizado": "2026-12-26T08:23:11.746Z",
- "actualizadoBogota": "26 de diciembre de 2026 a las 3:23 a. m.",
+ "actualizado": "2026-12-26T15:08:47.416Z",
+ "actualizadoBogota": "26 de diciembre de 2026 a las 10:08 a. m.",
  "fuentes": {
   "wwfInicio": "error: bloqueado y sin respaldo",
   "wwfNoticias": "error: sitio no disponible en esta corrida",
   "wwfRSS": "error: sitio no disponible en esta corrida",
   "prensa": 15,
-  "prensaBing": 11,
+  "prensaBing": 12,
   "prensaAmbiente": 8,
   "notasAbiertas": 0,
   "fotosPrensa": 11,
+  "paginasConFoto": 0,
   "fotosGaleria": 80,
   "videosCanal": 24,
   "traducciones": 3,
-  "errorTraduccion": "google: HTTP 429",
   "rutas": {
    "news.google.com": "directo",
    "www.bing.com": "directo",
    "www.youtube.com": "directo"
   },
-  "segundos": 39
+  "segundos": 25
  },
  "wwf": [
   {
@@ -1610,7 +1610,7 @@
    "fecha": "2026-12-19T18:54:41+00:00",
    "canal": "WWF Colombia",
    "titulo_en": "Sumapaz and Bogotá's 32 protected areas",
-   "resumen_en": "🌱🌳💧 Thanks to the 32 protected natural areas, we have water reserves and biodiversity, and we can adapt to extreme weather events. How many of them do you know? It's time to join in their conservation! \""
+   "resumen_en": "🌱🌳💧 Thanks to the 32 protected natural areas we have water reserves, biodiversity, and we can adapt to extreme climate phenomena. How many of them do you know? It's time to join its conservation! \""
   },
   {
    "id": "0NvtEhat3xM",
@@ -1709,7 +1709,7 @@
    "fecha": "2026-10-16T17:31:41+00:00",
    "canal": "WWF Colombia",
    "titulo_en": "After being looted, the turtles return to their nests",
-   "resumen_en": "For years, green sea turtle nests were raided and the hatchlings were left unprotected. But hope has its own form of patience. Communities protected and restored nesting beaches, while"
+   "resumen_en": "For years, green turtle nests were raided and hatchlings were left unprotected. But hope has its own form of patience. Communities protected and restored nesting beaches, while"
   },
   {
    "id": "ax4XzEjgk7w",
@@ -1853,7 +1853,7 @@
    "fecha": "2024-06-17T11:26:11+00:00",
    "canal": "WWF Colombia",
    "titulo_en": "A Peace-Building Experience With Nature in the Amazon Forest",
-   "resumen_en": "The Protected Areas & Peace program is a determined and joint commitment to this recovery of the territory with the help of rural communities and their economic development. Thanks to this process, families have changed."
+   "resumen_en": "The Protected Areas & Peace program is a determined and joint commitment to this recovery of the territory with the help of rural communities and their economic development. Thanks to this process, families have changed"
   }
  ],
  "media": {
