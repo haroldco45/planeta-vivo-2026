@@ -1,13 +1,13 @@
 {
- "actualizado": "2026-12-27T02:47:02.010Z",
- "actualizadoBogota": "26 de diciembre de 2026 a las 9:47 p. m.",
+ "actualizado": "2026-12-27T09:57:00.726Z",
+ "actualizadoBogota": "27 de diciembre de 2026 a las 4:57 a. m.",
  "fuentes": {
   "wwfInicio": "error: bloqueado y sin respaldo",
   "wwfNoticias": "error: sitio no disponible en esta corrida",
   "wwfRSS": "error: sitio no disponible en esta corrida",
-  "prensa": 14,
+  "prensa": 13,
   "prensaBing": 11,
-  "prensaAmbiente": 8,
+  "prensaAmbiente": 7,
   "notasAbiertas": 0,
   "fotosPrensa": 11,
   "paginasConFoto": 0,
@@ -20,7 +20,7 @@
    "www.bing.com": "directo",
    "www.youtube.com": "directo"
   },
-  "segundos": 27
+  "segundos": 23
  },
  "wwf": [
   {
@@ -507,6 +507,20 @@
  ],
  "prensa": [
   {
+   "id": "prensa-1v66a41",
+   "titulo": "Plan de Manejo del Parque Entrenubes refuerza la conservación de este ecosistema de Bogotá",
+   "resumen": "",
+   "fecha": "2026-12-27T02:49:59.000Z",
+   "imagen": "",
+   "credito": "",
+   "enlace": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOVVdMd3ZZc2F4R1pqcnBEOXJBdWdYazlIVFJwSDlFUVk4cUlhcC00VzJoY2QxTlJNM1BVQkR2RnYzVzJkS0FuV3dtM1RRLTNmOFRYdlB1dEtqaU1MdVJwRFZTdm5ZVTl1VVZrM1hqQ2dubk11YkRrdTEyeF9pN2lTS0ZCLW1FQlNXZ2h2LTVZa2prUHltdXZCb04weDlxOXBQSXVBckxtMFBIZS1aR3A5S2xXR0c?oc=5",
+   "fuente": "Bogota.gov.co",
+   "tipo": "prensa",
+   "destacada": false,
+   "primeraVez": "2026-12-11T17:51:11.855Z",
+   "titulo_en": "The Entrenubes Park Management Plan reinforces the conservation of this ecosystem in Bogotá"
+  },
+  {
    "id": "prensa-fwr2xy",
    "titulo": "No gaste en papel para los regalos de Navidad: estos centros comerciales de Bogotá los envuelve gratis",
    "resumen": "",
@@ -633,20 +647,6 @@
    "titulo_en": "How to have a sustainable Christmas? 5 tips from WWF"
   },
   {
-   "id": "prensa-1v66a41",
-   "titulo": "Plan de Manejo del Parque Entrenubes refuerza la conservación de este ecosistema de Bogotá",
-   "resumen": "",
-   "fecha": "2026-12-11T10:09:13.000Z",
-   "imagen": "",
-   "credito": "",
-   "enlace": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOVVdMd3ZZc2F4R1pqcnBEOXJBdWdYazlIVFJwSDlFUVk4cUlhcC00VzJoY2QxTlJNM1BVQkR2RnYzVzJkS0FuV3dtM1RRLTNmOFRYdlB1dEtqaU1MdVJwRFZTdm5ZVTl1VVZrM1hqQ2dubk11YkRrdTEyeF9pN2lTS0ZCLW1FQlNXZ2h2LTVZa2prUHltdXZCb04weDlxOXBQSXVBckxtMFBIZS1aR3A5S2xXR0c?oc=5",
-   "fuente": "Bogota.gov.co",
-   "tipo": "prensa",
-   "destacada": false,
-   "primeraVez": "2026-12-11T17:51:11.855Z",
-   "titulo_en": "The Entrenubes Park Management Plan reinforces the conservation of this ecosystem in Bogotá"
-  },
-  {
    "id": "prensa-1wg7fd7",
    "titulo": "Plan de Manejo de Entrenubes define la ruta para conservarlo",
    "resumen": "",
@@ -759,20 +759,6 @@
    "titulo_en": "They draw up a 2040 roadmap for Plastics Action in Colombia"
   },
   {
-   "id": "prensa-bjjpda",
-   "titulo": "¿CÓMO SE VIVE UNA EXPEDICIÓN CIENTÍFICA?",
-   "resumen": "",
-   "fecha": "2026-12-05T08:00:00.000Z",
-   "imagen": "",
-   "credito": "",
-   "enlace": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQd2Ewc3JIcG9idEFTTHc3N1RMMEFJRV9sQ1VSRzFxMnFnODJkaHZEb0N2VHpvaEFUWTk0aEJIVW5FdDZrRlpuTU84T3ZOTEdPbkxEeWJuUEVRdV9TazkwdWV3cUU5S09LTWlod25LeUJOdDdFTUJfTVg1aUJtNzFsT1V1eEtMZw?oc=5",
-   "fuente": "Diario del Sur",
-   "tipo": "prensa",
-   "destacada": false,
-   "primeraVez": "2026-12-17T19:39:14.292Z",
-   "titulo_en": "WHAT IS IT LIKE TO TAKE PART IN A SCIENTIFIC EXPEDITION?"
-  },
-  {
    "id": "prensa-1qwuq1j",
    "titulo": "Residuos plásticos: meta de circularidad al 2040",
    "resumen": "",
@@ -813,6 +799,20 @@
    "destacada": false,
    "primeraVez": "2026-12-12T09:16:41.415Z",
    "titulo_en": "CODS Analyzes WWF Living Planet Report 2026 - Guest Analyst: Daniel Cadena"
+  },
+  {
+   "id": "prensa-bjjpda",
+   "titulo": "¿CÓMO SE VIVE UNA EXPEDICIÓN CIENTÍFICA?",
+   "resumen": "",
+   "fecha": "2026-12-04T08:00:00.000Z",
+   "imagen": "",
+   "credito": "",
+   "enlace": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQd2Ewc3JIcG9idEFTTHc3N1RMMEFJRV9sQ1VSRzFxMnFnODJkaHZEb0N2VHpvaEFUWTk0aEJIVW5FdDZrRlpuTU84T3ZOTEdPbkxEeWJuUEVRdV9TazkwdWV3cUU5S09LTWlod25LeUJOdDdFTUJfTVg1aUJtNzFsT1V1eEtMZw?oc=5",
+   "fuente": "Diario del Sur",
+   "tipo": "prensa",
+   "destacada": false,
+   "primeraVez": "2026-12-17T19:39:14.292Z",
+   "titulo_en": "WHAT IS IT LIKE TO TAKE PART IN A SCIENTIFIC EXPEDITION?"
   },
   {
    "id": "prensa-kacg5q",
@@ -1710,7 +1710,7 @@
    "fecha": "2026-10-16T17:31:41+00:00",
    "canal": "WWF Colombia",
    "titulo_en": "After being looted, the turtles return to their nests",
-   "resumen_en": "For years, green sea turtle nests were raided and the hatchlings were left unprotected. But hope has its own form of patience. Communities protected and restored nesting beaches, while"
+   "resumen_en": "For years, green turtle nests were raided and the hatchlings were left unprotected. But hope has its own form of patience. Communities protected and restored nesting beaches, while"
   },
   {
    "id": "ax4XzEjgk7w",
