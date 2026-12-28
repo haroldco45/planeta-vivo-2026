@@ -1,6 +1,6 @@
 {
- "actualizado": "2026-12-28T09:31:20.806Z",
- "actualizadoBogota": "28 de diciembre de 2026 a las 4:31 a. m.",
+ "actualizado": "2026-12-28T20:40:17.048Z",
+ "actualizadoBogota": "28 de diciembre de 2026 a las 3:40 p. m.",
  "fuentes": {
   "wwfInicio": "error: bloqueado y sin respaldo",
   "wwfNoticias": "error: sitio no disponible en esta corrida",
@@ -9,18 +9,18 @@
   "prensaBing": 12,
   "prensaAmbiente": 7,
   "notasAbiertas": 0,
-  "fotosPrensa": 11,
+  "fotosPrensa": 12,
   "paginasConFoto": 0,
   "fotosGaleria": 80,
   "videosCanal": 24,
-  "traducciones": 3,
+  "traducciones": 4,
   "errorTraduccion": "google: HTTP 429",
   "rutas": {
    "news.google.com": "directo",
    "www.bing.com": "directo",
    "www.youtube.com": "directo"
   },
-  "segundos": 40
+  "segundos": 39
  },
  "wwf": [
   {
@@ -506,6 +506,20 @@
   }
  ],
  "prensa": [
+  {
+   "id": "prensa-jhma1e",
+   "titulo": "Colombia: la amenaza del Gobierno de sacar a Caquetá y Putumayo de la Amazonía alerta sobre los intereses extractivos en esos departamentos",
+   "resumen": "",
+   "fecha": "2026-12-28T05:00:00.000Z",
+   "imagen": "https://www.bing.com/th?id=ONUT.XPwkA-OfTutX9-vKbZT_9Q&pid=News",
+   "credito": "© Mongabay",
+   "enlace": "https://es.mongabay.com/2026/12/caqueta-putumayo-amazonia-colombia-plan-de-la-espriella-intereses-extractivos/",
+   "fuente": "Mongabay",
+   "tipo": "prensa",
+   "destacada": false,
+   "primeraVez": "2026-12-28T20:40:17.048Z",
+   "titulo_en": "Colombia: The government's threat to remove Caquetá and Putumayo from the Amazon region highlights the extractive interests in these departments"
+  },
   {
    "id": "prensa-1v66a41",
    "titulo": "Plan de Manejo del Parque Entrenubes refuerza la conservación de este ecosistema de Bogotá",
@@ -1569,20 +1583,6 @@
    "destacada": false,
    "primeraVez": "2026-11-24T04:23:39.178Z",
    "titulo_en": "Hidden camera captured a spectacled bear in Manta, Cundinamarca"
-  },
-  {
-   "id": "prensa-185b3im",
-   "titulo": "Los países acuerdan acelerar las medidas para alcanzar las metas de biodiversidad de 2030 en la",
-   "resumen": "",
-   "fecha": "2026-10-31T07:00:00.000Z",
-   "imagen": "",
-   "credito": "",
-   "enlace": "https://news.google.com/rss/articles/CBMizgJBVV95cUxORmNuNC1iRk9sa3pMeXlOb2J3Z0JiQUhCMHpsTFZ6RU9sMFpMYXlzVVlSRTY3UzN4R1d5SEZrdDhqZC1Sd0haZm9NTC1CY2FhcHhTT1BsWXgwZFpGelZiLUJ4eS05TUdJeEJKYnhIUF94MlZnWGpZV0RkX25hZUVGd1FzRExBamltTjNING9JaEVJNmVOcFpGblJKU1dKRTh3NU82OG5ac3BlUk5pbDNxSWllVnhINkRKdlFUUTV4SF91R1NkSldTNUlaeFg3djdEMW51UGhfOXdkX00ybGdOV29ab2xmMkt6UGZQNzVWVHpDZFlwUW9NbzhHcTdNMU9EM3hCNGN0ejFTNWhPdVB3Qy12UDc5bnhlQndIeThNMzhBOUJNdU5tQkpuSU9PZGtVczlNUElHMkttVkdsSzVuenk1cDdGd2plYUVfQlBR?oc=5",
-   "fuente": "WWF España",
-   "tipo": "prensa",
-   "destacada": false,
-   "primeraVez": "2026-11-20T13:28:31.046Z",
-   "titulo_en": "Countries agree to accelerate measures to achieve the 2030 biodiversity goals in the"
   }
  ],
  "videos": [
@@ -1710,7 +1710,7 @@
    "fecha": "2026-10-16T17:31:41+00:00",
    "canal": "WWF Colombia",
    "titulo_en": "After being looted, the turtles return to their nests",
-   "resumen_en": "For years, green turtle nests were raided and the hatchlings were left unprotected. But hope has its own form of patience. Communities protected and restored nesting beaches, while"
+   "resumen_en": "For years, green sea turtle nests were raided and the hatchlings were left unprotected. But hope has its own form of patience. Communities protected and restored nesting beaches, while"
   },
   {
    "id": "ax4XzEjgk7w",
