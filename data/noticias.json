@@ -1,6 +1,6 @@
 {
- "actualizado": "2026-12-28T20:40:17.048Z",
- "actualizadoBogota": "28 de diciembre de 2026 a las 3:40 p. m.",
+ "actualizado": "2026-12-29T03:31:37.548Z",
+ "actualizadoBogota": "28 de diciembre de 2026 a las 10:31 p. m.",
  "fuentes": {
   "wwfInicio": "error: bloqueado y sin respaldo",
   "wwfNoticias": "error: sitio no disponible en esta corrida",
@@ -13,14 +13,14 @@
   "paginasConFoto": 0,
   "fotosGaleria": 80,
   "videosCanal": 24,
-  "traducciones": 4,
+  "traducciones": 3,
   "errorTraduccion": "google: HTTP 429",
   "rutas": {
    "news.google.com": "directo",
    "www.bing.com": "directo",
    "www.youtube.com": "directo"
   },
-  "segundos": 39
+  "segundos": 40
  },
  "wwf": [
   {
@@ -1569,20 +1569,6 @@
    "destacada": false,
    "primeraVez": "2026-11-01T13:00:21.002Z",
    "titulo_en": "The huge debt to the oceans at the close of biodiversity COP17"
-  },
-  {
-   "id": "prensa-1ucicmp",
-   "titulo": "Cámara escondida captó un oso de anteojos en Manta, Cundinamarca",
-   "resumen": "",
-   "fecha": "2026-10-31T07:00:00.000Z",
-   "imagen": "",
-   "credito": "",
-   "enlace": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPRnZ3RWIxdTZ4UVdSOEZTbFM3N3JuNWR2c2lzVG5xYWU5cnJsQk5mbXBSUy1BM25UTkszd193SEExaGNXWHNOazY1NF9ycEZLTXY0cnM4OVVSNlAtTXRXalV1R0ZwMFR2eHc5aHBxQVRxQ1d4cGlVcDd5VmQyaDhNNmlDS3BENXM0VktYekIydi1jS1BNNy05UA?oc=5",
-   "fuente": "Canal Capital",
-   "tipo": "prensa",
-   "destacada": false,
-   "primeraVez": "2026-11-24T04:23:39.178Z",
-   "titulo_en": "Hidden camera captured a spectacled bear in Manta, Cundinamarca"
   }
  ],
  "videos": [
@@ -1710,7 +1696,7 @@
    "fecha": "2026-10-16T17:31:41+00:00",
    "canal": "WWF Colombia",
    "titulo_en": "After being looted, the turtles return to their nests",
-   "resumen_en": "For years, green sea turtle nests were raided and the hatchlings were left unprotected. But hope has its own form of patience. Communities protected and restored nesting beaches, while"
+   "resumen_en": "For years, green turtle nests were raided and the hatchlings were left unprotected. But hope has its own form of patience. Communities protected and restored nesting beaches, while"
   },
   {
    "id": "ax4XzEjgk7w",
